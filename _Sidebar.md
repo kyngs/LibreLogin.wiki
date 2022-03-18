@@ -6,6 +6,7 @@
   - [[Authorization Commands]]
   - [[Premium Commands]]
   - [[Staff Commands]]
+  - [[Other Commands]]
 ### Guides
   - [[Database Migration]]
 ### Considerations
