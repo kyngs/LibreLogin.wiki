@@ -1,5 +1,5 @@
 # Login
-`/login <password>` - No permission needed
+`/login <password>` - Logs you in - No permission needed
 
 # Register
-`/register <password> <passwordRepeat>` - No permission neeeded
+`/register <password> <passwordRepeat>` - Registers you - No permission neeeded
