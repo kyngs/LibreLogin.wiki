@@ -4,6 +4,8 @@
   - [[Automatic and Manual Name Migration]]
 ### Commands
   - [[Authorization Commands]]
+  - [[Premium Commands]]
+  - [[Staff Commands]]
 ### Guides
   - [[Database Migration]]
 ### Considerations
