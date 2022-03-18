@@ -1,7 +1,7 @@
 LibrePremium allows autologin for premium players.
 
 ## Enable it
-Use the `/premium \<password>` command to enable it 
+Use the `/premium <password>` command to enable it 
 
 Use the`/cracked` command to disable it
 
