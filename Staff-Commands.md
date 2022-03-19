@@ -17,4 +17,4 @@
 `/librepremium user info <name>` - Shows information (UUID, Premium UUID) about user - **librepremium.user.info**
 
 ### Migrate
-`/librepremium user migrate` <name> <newName> - Migrates data to a new name, disables autologin if it was enabled. - **librepremium.user.migrate**
+`/librepremium user migrate <name> <newName>` - Migrates data to a new name, disables autologin if it was enabled. - **librepremium.user.migrate**
