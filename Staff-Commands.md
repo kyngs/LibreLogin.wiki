@@ -14,7 +14,7 @@
 `/librepremium user <subcommand>` - Needs subcommand - Permission per subcommand
 
 ### Info
-`/librepremium user info <name>` - Shows information (UUID, Premium UUID) about user - **librepremium.user.info**
+`/librepremium user info <name>` - Shows information (UUID, Premium UUID, Join Date and Last Seen) about user - **librepremium.user.info**
 
 ### Migrate
 `/librepremium user migrate <name> <newName>` - Migrates data to a new name, disables autologin if it was enabled. - **librepremium.user.migrate**
