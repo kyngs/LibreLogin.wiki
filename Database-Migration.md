@@ -1,3 +1,12 @@
+# Migrations implemented
+*If your old plugin is not supported (yet), please register as some random user with password "testpassword", and then send me the MySQL DB row of that player to my PMs on Discord.*
+
+- [x] JPremium SHA256
+- [ ] JPremium BCrypt 
+- [ ] YourOldPlugin Here
+
+# Migration
+
 This is a quick guide to explain how to migrate databases
 
 Locate the following section in config.yml and fill it out:
