@@ -1,14 +1,17 @@
-### Features
+## Features
   - [[Name Validation]]
   - [[Auto Login]]
   - [[Automatic and Manual Name Migration]]
-### Commands
+## Commands
   - [[Authorization Commands]]
   - [[Premium Commands]]
   - [[Staff Commands]]
   - [[Other Commands]]
-### Guides
+## Guides
   - [[Database Migration]]
-### Considerations
+## Considerations
   - [[Mojang API]]
   - [[Profile Conflicts]]
+## API
+  - [[Basic API Information]]
+  - [[API Events]]
