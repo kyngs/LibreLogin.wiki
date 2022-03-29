@@ -11,3 +11,4 @@ You need to get the LibrePremium plugin instance via the platform's plugin manag
 # Warnings
 Under any circumstances, you must use only the **classes from the API package**. The API part will get migrated to a separate dependency in the future.
 
+**If there is a feature that is contained in the implementation, but not in the API. Please open up an issue and we will solve it**
