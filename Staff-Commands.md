@@ -24,3 +24,12 @@
 
 ### Delete
 `/librepremium user delete <name>` - Deletes the user. **WARNING: IF YOU DELETE AN USER, THEIR DATA WILL BE LOST FOREVER. CONSIDER USING UNREGISTER INSTEAD** - **librepremium.user.delete**
+
+### Premium
+`/librepremium user premium <name>` - Enables autologin for a player - **librepremium.user.premium**
+
+### Cracked
+`/librepremium user cracked <name>` - Disables autologin for a player - **librepremium.user.cracked**
+
+### Register
+`/librepremium user register <name> <password>` - Registers an user with the specified name and password - **librepremium.user.register**
