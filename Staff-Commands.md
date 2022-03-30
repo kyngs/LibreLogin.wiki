@@ -18,3 +18,9 @@
 
 ### Migrate
 `/librepremium user migrate <name> <newName>` - Migrates data to a new name, disables autologin if it was enabled. - **librepremium.user.migrate**
+
+### Unregister
+`/librepremium user unregister <name>` - Unregisters the user, if someone registers on this name again, they will keep the stuff (inventories, plugin data, etc.) from the old player. - **librepremium.user.unregister**
+
+### Delete
+`/librepremium user delete <name>` - Deletes the user. **WARNING: IF YOU DELETE AN USER, THEIR DATA WILL BE LOST FOREVER. CONSIDER USING UNREGISTER INSTEAD** - **librepremium.user.delete**
