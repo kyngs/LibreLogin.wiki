@@ -21,3 +21,7 @@ Configure the config.conf file generated in the plugin's folder.
 The configuration includes comments, to help you configure the plugin.
 
 Then start the proxy, and you should be ready to go.
+
+# What comes next?
+I suggest you read all of the articles on the wiki.
+Especially [[Database Migration]] should be useful.
