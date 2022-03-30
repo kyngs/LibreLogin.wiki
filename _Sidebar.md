@@ -8,6 +8,7 @@
   - [[Staff Commands]]
   - [[Other Commands]]
 ## Guides
+  - [[Instalation]]
   - [[Database Migration]]
 ## Considerations
   - [[Mojang API]]
