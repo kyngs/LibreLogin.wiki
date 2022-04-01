@@ -5,7 +5,7 @@ You can obtain the plugin from the following sources:
 
 # Installation
 
-Turn down the proxy. 
+Turn off the proxy. 
 
 Download the jar file and place it in your plugins folder.
 
