@@ -9,20 +9,30 @@
 
 This is a quick guide to explain how to migrate databases
 
-Locate the following section in config.yml and fill it out:
-```yaml
-migration:
-  on-next-startup: false # Set this to true, remember to set it to false when migration is complete!
-  type: "" # Set the migrator, currently, you can only migrate from JPremium(SHA256 only, BCrypt not supported)
-  old-database:
-    host: "" # Fill the old database host
-    port: 3306 # Fill the old database port
-    username: "" # Fill the old database username
-    password: "" # Fill the old database password
-    database: "" # Fill the old database name
-    table: "" # Fill the table which contains the data you want to migrate
+Locate the following section in config.conf and fill it out:
+```hocon
+migration {
+    old-database {
+        # The name of the old database.
+        database=""
+        # The host of the old database.
+        host=localhost
+        # The password of the old database.
+        password=""
+        # The port of the old database.
+        port=3306
+        # The table of the old database.
+        table=user-data
+        # The user of the old database.
+        user=root
+    }
+    # Migrate the database on the next startup.
+    on-next-startup=false
+    # The type of the migration.
+    # Available Types: JPremium
+    type=""
+}
 ```
-
 After you do this, restart the proxy, on startup, you should see status messages in the log.
 
 After the migration is complete, shut down the proxy and set on-next-startup to false.
