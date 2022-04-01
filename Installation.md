@@ -20,8 +20,26 @@ A message like this will print to the console:
 Configure the config.conf file generated in the plugin's folder.
 The configuration includes comments, to help you configure the plugin.
 
-Then start the proxy, and you should be ready to go.
+# Migration
+**This is an important step so that your players do not lose their data.**
+
+## Migrating from an Offline Mode server that didn't have any authorization plugin
+When configuring LibrePremium locate the `new-uuid-creator` option in the config and set it to CRACKED
+
+This should make sure that your players do not lose their stuff.
+```hocon
+new-uuid-creator=CRACKED
+```
+## Migrating from an Online Mode server
+When configuring LibrePremium locate the `new-uuid-creator` option in config and set it to MOJANG
+
+This should make sure that your online mode players do not lose their stuff.
+```hocon
+new-uuid-creator=MOJANG
+```
+## Migrating from authorization plugin
+Please refer to [[Database Migration]]
 
 # What comes next?
-I suggest you read all of the articles on the wiki.
-Especially [[Database Migration]] should be useful.
+Now you should be ready to go, thanks for choosing LibrePremium as your authorization plugin.
+I recommend you to read other articles on the wiki, so you can explore all of LibrePremium's possibilities.
