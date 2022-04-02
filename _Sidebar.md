@@ -10,6 +10,7 @@
 ## Guides
   - [[Installation]]
   - [[Database Migration]]
+  - [[Choosing UUID Creator]]
 ## Considerations
   - [[Mojang API]]
   - [[Profile Conflicts]]
