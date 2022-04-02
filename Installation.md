@@ -30,12 +30,12 @@ I personally recommend [NanoLimbo](https://www.spigotmc.org/resources/nanolimbo-
 **This is an important step so that your players do not lose their data.**
 
 ## Migrating from an Offline Mode server that didn't have any authorization plugin
-to be done
+[CRACKED UUID creator is probably the best choice for you.](https://github.com/kyngs/LibrePremium/wiki/UUID-Creators#cracked)
 ## Migrating from an Online Mode server
-to be done
+[MOJANG UUID creator is probably the best choice for you.](https://github.com/kyngs/LibrePremium/wiki/UUID-Creators#mojang)
 ## Migrating from authorization plugin
 Please refer to [[Database Migration]]
-
+As far as UUID creators go, use RANDOM.
 # What comes next?
 Now you should be ready to go, thanks for choosing LibrePremium as your authorization plugin.
 I recommend you to read other articles on the wiki, so you can explore all of LibrePremium's possibilities.
