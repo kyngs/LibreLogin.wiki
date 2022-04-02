@@ -30,19 +30,9 @@ I personally recommend [NanoLimbo](https://www.spigotmc.org/resources/nanolimbo-
 **This is an important step so that your players do not lose their data.**
 
 ## Migrating from an Offline Mode server that didn't have any authorization plugin
-When configuring LibrePremium locate the `new-uuid-creator` option in the config and set it to CRACKED
-
-This should make sure that your players do not lose their stuff.
-```hocon
-new-uuid-creator=CRACKED
-```
+to be done
 ## Migrating from an Online Mode server
-When configuring LibrePremium locate the `new-uuid-creator` option in config and set it to MOJANG
-
-This should make sure that your online mode players do not lose their stuff.
-```hocon
-new-uuid-creator=MOJANG
-```
+to be done
 ## Migrating from authorization plugin
 Please refer to [[Database Migration]]
 
