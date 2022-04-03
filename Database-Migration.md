@@ -2,6 +2,7 @@
 *If your old plugin is not supported (yet), please register as some random user with password "testpassword", and then send me the MySQL DB row of that player to my PMs on Discord.*
 
 - [x] JPremium SHA256
+- [x] AuthMe BCrypt
 - [ ] JPremium BCrypt 
 - [ ] YourOldPlugin Here
 
