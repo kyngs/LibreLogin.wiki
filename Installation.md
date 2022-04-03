@@ -34,8 +34,8 @@ I personally recommend [NanoLimbo](https://www.spigotmc.org/resources/nanolimbo-
 ## Migrating from an Online Mode server
 [MOJANG UUID creator is probably the best choice for you.](https://github.com/kyngs/LibrePremium/wiki/UUID-Creators#mojang)
 ## Migrating from authorization plugin
-Please refer to [[Database Migration]]
-As far as UUID creators go, use RANDOM.
+Please refer to [[Database Migration]]<br>
+In each option, you will be told which UUID creator to use.
 # What comes next?
 Now you should be ready to go, thanks for choosing LibrePremium as your authorization plugin.
 I recommend you to read other articles on the wiki, so you can explore all of LibrePremium's possibilities.
