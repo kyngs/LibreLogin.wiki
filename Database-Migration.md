@@ -29,8 +29,9 @@ migration {
     }
     # Migrate the database on the next startup.
     on-next-startup=false
-    # The type of the migration.
-    # Available Types: JPremium
+    # The type of the migration. Available Types:
+    # JPremium - Can convert from JPremium SHA256
+    # AuthMe - Can convert from AuthMe BCrypt
     type=""
 }
 ```
