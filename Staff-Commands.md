@@ -33,3 +33,6 @@
 
 ### Register
 `/librepremium user register <name> <password>` - Registers an user with the specified name and password - **librepremium.user.register**
+
+### Login
+`/librepremium user login <name>` - Logs in the supplied user (assuming the user is online and unauthorized) - **librepremium.user.login**
