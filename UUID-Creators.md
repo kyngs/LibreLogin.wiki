@@ -1,5 +1,5 @@
 LibrePremium Offers three UUID creators, each has its benefits and drawbacks.<br>
-These only apply to new players.
+**These only apply to new players.**
 
 # RANDOM
 This one is pretty straightforward, it generates UUID randomly.<br>
