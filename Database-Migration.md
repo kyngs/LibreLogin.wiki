@@ -1,8 +1,11 @@
 # Migrations implemented
-*If your old plugin is not supported (yet), please register as some random user with password "testpassword", and then send me the MySQL DB row of that player to my PMs on Discord.*
+*If your old plugin is not supported (yet), please register as some random user with the password "testpassword", and then send me the MySQL DB row of that player to my PMs on Discord.*
 
 - [x] JPremium SHA256
 - [x] AuthMe BCrypt
+- [x] AuthMe SHA256
+- [x] Aegis BCrypt
+- [x] DynamicBungeeAuth SHA512
 - [ ] JPremium BCrypt 
 - [ ] YourOldPlugin Here
 
