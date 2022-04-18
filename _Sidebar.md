@@ -17,3 +17,6 @@
 ## API
   - [[Basic API Information]]
   - [[API Events]]
+## Useful stuff
+  - [[Config]]
+  - [[Messages]]
