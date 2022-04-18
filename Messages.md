@@ -1,0 +1,133 @@
+**Please note, that the messages provided here might not be actual**
+```
+#  !!THIS FILE IS WRITTEN IN THE HOCON FORMAT!!
+#  The hocon format is very similar to JSON, but it has some extra features.
+#  You can find more information about the format on the sponge wiki:
+#  https://docs.spongepowered.org/stable/en/server/getting-started/configuration/hocon.html
+#  ----------------------------------------------------------------------------------------
+#  LibrePremium Messages
+#  ----------------------------------------------------------------------------------------
+#  This file contains all of the messages used by the plugin, you are welcome to fit it to your needs.
+#  You can find more information about LibrePremium on the github page:
+#  https://github.com/kyngs/LibrePremium
+
+# This message is displayed when the player tries to authorize again.
+error-already-authorized="You are already authorized!"
+# This message is displayed when the player tries to register again.
+error-already-registered="You are already registered!"
+# This message is displayed when the configuration file is corrupted.
+error-corrupted-configuration="Configuration is corrupted, old one is going to be kept. Cause: %cause%"
+# This message is displayed when the messages.conf file is corrupted.
+error-corrupted-messages="Messages are corrupted, old ones are going to be kept. Cause: %cause%"
+# This message is displayed when the player uses a command with invalid syntax.
+error-invalid-syntax="Usage: <c2>{command}</c2> <c3>{syntax}</c3>"
+# This message is displayed when the player tries to run /premiumconfirm, before running /premium.
+error-no-confirm="Please use /premium <password> first!"
+# This message is displayed when the player does not have permission to use a command.
+error-no-permission="You do not have permission to use this command!"
+# This message is displayed when the player tries to use a command that requires authorization.
+error-not-authorized="Please authorize first!"
+# This message is displayed when the player tries to enable autologin, but they already have it enabled.
+error-not-cracked="You have autologin enabled, disable it using /cracked!"
+# This message is displayed when the player tries to enable autologin, but their account does not exist in the Mojang database.
+error-not-paid="This account does not exist in the Mojang database!"
+# This message is displayed when the player tries to disable autologin, but they do not have it enabled.
+error-not-premium="You do not have autologin enabled, enable it using /premium <password>!"
+# This message is displayed when the player tries to login, when they are not registered.
+error-not-registered="Please register first!"
+# This message is displayed when someone tries to move account to an occupied username.
+error-occupied-user="This username is already occupied!"
+# This message is displayed when the player tries to login with corrupted password.
+error-password-corrupted="Your password is corrupted, please contact an administrator!"
+# This message is displayed when the player tries to register with different passwords.
+error-password-not-match="Passwords do not match!"
+# This message is displayed when the player tries to authorize with wrong password.
+error-password-wrong="Wrong password!"
+# This message is displayed when someone attempts to refer an authenticated player.
+error-player-authorized="This player is already authenticated!"
+# This message is displayed when someone attempts to refer an unregistered player.
+error-player-not-registered="This player is not registered!"
+# This message is displayed when someone attempts to refer an offline player.
+error-player-offline="This player is offline!"
+# This message is displayed when someone attempts to refer an online player.
+error-player-online="This player is online!"
+# This message is displayed when the Mojang API is rate limiting us, therefore we cannot verify whether there is an account with the given username.
+error-premium-throttled="The Mojang API is rate limiting our server, please try the command again in a while!"
+# This message is displayed when there was an unknown issue while communicating with Mojang, therefore we cannot verify whether there is an account with the given username.
+# The error will be printed to the console
+error-premium-unknown="There was an unknown error while communicating with the mojang API, please check console for further details!"
+# This message is displayed when the player tries to send commands too fast.
+error-throttle="You are sending commands too fast! Please wait a bit."
+# This message is displayed when an unknown error occurs.
+error-unknown="An unknown error occurred! Check console for further information."
+# This message is displayed when the player uses an unknown command.
+error-unknown-command="Unknown command!"
+# This message is displayed when someone attempts to refer an unknown user.
+error-unknown-user="This user does not exist!"
+# This message is displayed when something has been deleted.
+info-deleted="Deleted!"
+# This message is displayed when something is being deleted.
+info-deleting="Deleting..."
+# This message is displayed when something is disabling.
+info-disabling="Disabling..."
+# This message is displayed when something has been edited.
+info-edited="Edited!"
+# This message is displayed when something is being edited.
+info-editing="Editing..."
+# This message is displayed when something is enabling.
+info-enabling="Enabling..."
+# This message is displayed when the player logs in.
+info-logged-in="Logged in!"
+# This message is displayed when the player attempts to log in.
+info-logging-in="Logging in..."
+# This message is displayed when the player registers.
+info-registered="Registered!"
+# This message is displayed when the player attempts to register.
+info-registering="Registering..."
+# This message is displayed when something has been reloaded.
+info-reloaded="Reloaded!"
+# This message is displayed when something is being reloaded.
+info-reloading="Reloading..."
+# This message is displayed when the player's information is requested.
+info-user="UUID: %uuid%\nPremium UUID: %premium_uuid%\nLast Seen: %last_seen%\nJoined: %joined%\n"
+# This message is displayed when the player's username is not allowed.
+# See https://github.com/kyngs/LibrePremium/wiki/Name-Validation for more information.
+kick-illegal-username="You have illegal characters in your username or/and your username is longer than 16 characters!"
+# This message is displayed when the player's username is not in the correct case.
+# See https://github.com/kyngs/LibrePremium/wiki/Name-Validation for more information.
+kick-invalid-case-username="Please, change your username to &c%username%"
+# This occurs, when there is a profile conflict.
+# See https://github.com/kyngs/LibrePremium/wiki/Profile-Conflicts for more information.
+kick-name-mismatch="Oh no! It looks like an premium user with activated auto login changed their nickname to %nickname%, therefore there are 2 colliding accounts. Please contact support immediately."
+# This message is displayed when the player is kicked because there is not any server available.
+kick-no-server="There's no available server to connect you to. Please try again later."
+# This message is displayed when the player's username is already taken.
+kick-occupied-username="Please, change your username to &c%username%"
+# This message is displayed when the Mojang API is rate limiting us, therefore we cannot verify whether there is an account with the given username.
+kick-premium-error-throttled="The Mojang API is rate limiting our server, please try joining again in a while!"
+# This message is displayed when there was an unknown issue while communicating with Mojang, therefore we cannot verify whether there is an account with the given username.
+# The error will be printed to the console
+kick-premium-error-undefined="There was some issue while communicating with Mojang, if the problem persists, contact the server administrators!"
+# This message is displayed when the player disables autologin, they need to be kicked.
+kick-premium-info-disabled="Autologin disabled!"
+# This message is displayed when the player enables autologin, they need to be kicked.
+kick-premium-info-enabled="Autologin enabled!"
+# This message is displayed when the player takes too long to authorize. (You can specify this time limit in the config file)
+kick-time-limit="You took too long to authorize!"
+# This message is displayed when the player is prompted to confirm autologin.
+prompt-confirm="You are about to enable premium autologin, please take note, that you &4WILL NOT&r be able to connect to your account from cracked client. You can turn this off later by using /cracked. To confirm this action, you have 5 minutes to run /confirmpremium"
+# This message is displayed when the player is prompted to login.
+prompt-login="Please login using: /login <password>"
+# This message is displayed when the player is prompted to register.
+prompt-register="Please register using: /register <password> <passwordRepeat>"
+# The config revision number. !!DO NOT TOUCH THIS!!
+revision=0
+# This subtitle is displayed when the player is prompted to login. Make sure that you have use-titles set to true in the configuration.
+sub-title-login="&bLogin"
+# This subtitle is displayed when the player is prompted to register. Make sure that you have use-titles set to true in the configuration.
+sub-title-register="&bRegister"
+# This title is displayed when the player is prompted to login. Make sure that you have use-titles set to true in the configuration.
+title-login="&bLogin"
+# This title is displayed when the player is prompted to register. Make sure that you have use-titles set to true in the configuration.
+title-register="&bRegister"
+```
