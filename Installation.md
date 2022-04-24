@@ -17,8 +17,8 @@ A message like this will print to the console:
 [16:39:51 WARN] [librepremium]: !! A new configuration was generated, please fill it out, if in doubt, see the wiki !!
 ```
 
-Configure the config.conf file generated in the plugin's folder.
-The configuration includes comments, to help you configure the plugin.
+**Configure the config.conf file generated in the plugin's folder.**
+**The configuration includes comments, to help you configure the plugin.**
 
 # Limbo
 You need to choose and secure your Limbo. Most people use standard Minecraft servers as a limbo, this is insecure, overkill and can't hold many players.
