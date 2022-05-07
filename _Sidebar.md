@@ -2,6 +2,7 @@
   - [[Name Validation]]
   - [[Auto Login]]
   - [[Automatic and Manual Name Migration]]
+  - [[2FA]]
 ## Commands
   - [[Authorization Commands]]
   - [[Premium Commands]]
