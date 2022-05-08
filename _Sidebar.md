@@ -3,6 +3,7 @@
   - [[Auto Login]]
   - [[Automatic and Manual Name Migration]]
   - [[2FA]]
+  - [[Floodgate]]
 ## Commands
   - [[Authorization Commands]]
   - [[Premium Commands]]
