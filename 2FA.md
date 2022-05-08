@@ -4,3 +4,9 @@ LibrePremium as the only proxy authentication plugin on the market offers 2FA vi
 * On BungeeCord and Velocity, you must add the "Protocolize" plugin. [Download it here.](https://www.spigotmc.org/resources/protocolize-protocollib-for-bungeecord-waterfall-velocity.63778/)
 * You must have TOTP enabled in the configuration, by default it is enabled.
 * You must ensure that players can look downwards in your limbo, otherwise they won't be able to scan the QR code.
+
+# How to use it?
+Login normally and send the /2fa command.
+You will be sent into limbo and provided with a map with the QR Code.
+You then scan this QR Code into your auth app of choice (Authy, Google Authenticator, etc.) and reconnect.
+Now when logging in you must also provide the code, /login <password> <2facode>
