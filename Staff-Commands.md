@@ -36,3 +36,6 @@
 
 ### Login
 `/librepremium user login <name>` - Logs in the supplied user (assuming the user is online and unauthorized) - **librepremium.user.login**
+
+### 2FAOff
+`/librepremium user 2faoff <name>` - Disables the user's 2FA - **librepremium.user.2faoff**
