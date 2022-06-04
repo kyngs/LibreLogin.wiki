@@ -9,4 +9,4 @@ LibrePremium is the only proxy authentication plugin on the market that offers 2
 Login normally and send the /2fa command.
 You will be sent into limbo and provided with a map with the QR Code.
 You then scan this QR Code into your auth app of choice (Authy, Google Authenticator, etc.) and reconnect.
-Now when logging in you must also provide the code, /login <password> <2facode>
+Now when logging in you must also provide the code, `/login <password> <2facode>`
