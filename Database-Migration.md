@@ -6,7 +6,7 @@
 - [x] AuthMe SHA256
 - [x] Aegis BCrypt
 - [x] DynamicBungeeAuth SHA512
-- [ ] JPremium BCrypt 
+- [x] JPremium BCrypt 
 - [ ] YourOldPlugin Here
 
 # Migration
