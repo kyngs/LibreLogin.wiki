@@ -1,5 +1,4 @@
-LibrePremium offers a vast API, which allows you to fit LibrePremium exactly to your needs.
-Unfortunately, most of it is undocumented. If you are clueless about what something does, fill up an issue, I will try to answer it ASAP.
+LibrePremium offers a vast API, which allows you to fit LibrePremium exactly to your needs. If you are clueless about what something does, fill up an issue, I will try to answer it ASAP.
 
 # Obtaining
 We are currently on JitPack. Check their [site](https://jitpack.io/#kyngs/LibrePremium/) for further info.
