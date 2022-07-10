@@ -21,13 +21,11 @@ A message like this will print to the console:
 **The configuration includes comments, to help you configure the plugin.**
 
 # Limbo
-You need to choose and secure your Limbo. Most people use standard Minecraft servers as a limbo, this is insecure, overkill and can't hold many players.
-I personally recommend [NanoLimbo](https://www.spigotmc.org/resources/nanolimbo-1-8-1-18.86198/) as a Limbo server, it is lightweight, configurable, and can hold hundreds if not thousands of players.
-
-**Currently NanoLimbo does not work with 1.18.2 (ViaVersion will not help), you can fix this by setting the spawn on Y 400 or higher.**
+You need to choose and secure your Limbo. Most people use standard Minecraft servers as a limbo, this is insecure, overkill, and can't hold many players.
+I recommend [NanoLimbo](https://www.spigotmc.org/resources/nanolimbo-1-8-1-18.86198/) as a Limbo server, it is lightweight, configurable, and can hold hundreds if not thousands of players.
 
 # Migration
-**This is an important step so that your players do not lose their data.**
+**This is an essential step so that your players do not lose their data.**
 
 ## Migrating from an Offline Mode server that didn't have any authorization plugin
 [CRACKED UUID creator is probably the best choice for you.](https://github.com/kyngs/LibrePremium/wiki/UUID-Creators#cracked)
@@ -35,7 +33,7 @@ I personally recommend [NanoLimbo](https://www.spigotmc.org/resources/nanolimbo-
 [MOJANG UUID creator is probably the best choice for you.](https://github.com/kyngs/LibrePremium/wiki/UUID-Creators#mojang)
 ## Migrating from authorization plugin
 Please refer to [[Database Migration]]<br>
-You should use RANDOM as your UUID creator.
+It would be best if you used RANDOM as your UUID creator.
 # What comes next?
 Now you should be ready to go, thanks for choosing LibrePremium as your authorization plugin.
-I recommend you to read other articles on the wiki, so you can explore all of LibrePremium's possibilities.
+I recommend you to read other articles on the wiki so that you can explore all of LibrePremium's possibilities.
