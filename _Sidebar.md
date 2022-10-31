@@ -13,6 +13,7 @@
   - [[Installation]]
   - [[Database Migration]]
   - [[UUID Creators]]
+  - [[Configuring Forced Hosts]]
 ## Considerations
   - [[Mojang API]]
   - [[Profile Conflicts]]
