@@ -141,6 +141,37 @@ revision=2
 sub-title-login="&e/login &b<password>"
 # This subtitle is displayed when the player is prompted to register. Make sure that you have use-titles set to true in the configuration.
 sub-title-register="&e/register &b<password> <password>"
+# This section contains syntax for commands. It is pretty large, so most people leave the defaults.
+syntax {
+    # This message is displayed when the player attempts to confirm 2FA with wrong syntax.
+    "2fa-confirm"="<code>"
+    # This message is displayed when the player attempts to change password with wrong syntax.
+    change-password="<oldPassword> <newPassword>"
+    # This message is displayed when the player attempts to login with wrong syntax.
+    login="<password> [2fa_code]"
+    # This message is displayed when the player attempts to enable premium autologin with wrong syntax.
+    premium="<password>"
+    # This message is displayed when the player attempts to register with wrong syntax.
+    register="<password> <passwordRepeat>"
+    # This message is displayed when the player attempts to disable 2FA for other user with wrong syntax.
+    user-2fa-off="<name>"
+    # This message is displayed when the player attempts to disable premium autologin for other user with wrong syntax.
+    user-cracked="<name>"
+    # This message is displayed when the player attempts to delete user with wrong syntax.
+    user-delete="<name>"
+    # This message is displayed when the player attempts to get user info with wrong syntax.
+    user-info="<name>"
+    # This message is displayed when the player attempts to login other user with wrong syntax.
+    user-login="<name>"
+    # This message is displayed when the player attempts to migrate user with wrong syntax.
+    user-migrate="<name> <newName>"
+    # This message is displayed when the player attempts to enable premium autologin for other user with wrong syntax.
+    user-premium="<name>"
+    # This message is displayed when the player attempts to register other user with wrong syntax.
+    user-register="<name> <password>"
+    # This message is displayed when the player attempts to unregister user with wrong syntax.
+    user-unregister="<name>"
+}
 # This title is displayed when the player is prompted to login. Make sure that you have use-titles set to true in the configuration.
 title-login="&6&lLogin"
 # This title is displayed when the player is prompted to register. Make sure that you have use-titles set to true in the configuration.
