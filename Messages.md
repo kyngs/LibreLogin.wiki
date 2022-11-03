@@ -1,5 +1,4 @@
-**Please note, that the messages provided here might not be actual**
-```
+```hocon
 #  !!THIS FILE IS WRITTEN IN THE HOCON FORMAT!!
 #  The hocon format is very similar to JSON, but it has some extra features.
 #  You can find more information about the format on the sponge wiki:
@@ -19,6 +18,10 @@ error-already-registered="You are already registered!"
 error-corrupted-configuration="Configuration is corrupted, old one is going to be kept. Cause: %cause%"
 # This message is displayed when the messages.conf file is corrupted.
 error-corrupted-messages="Messages are corrupted, old ones are going to be kept. Cause: %cause%"
+# This message is displayed when the player tries to register with a password that is too short or forbidden.
+error-forbidden-password="The password is too short and/or is not allowed!"
+# This message is displayed when the player is executing a command, but they are coming from Floodgate.
+error-from-floodgate="You can't use this command from Floodgate!"
 # This message is displayed when the player uses a command with invalid syntax.
 error-invalid-syntax="Usage: <c2>{command}</c2> <c3>{syntax}</c3>"
 # This message is displayed when the player tries to run /premiumconfirm, before running /premium.
@@ -27,6 +30,8 @@ error-no-confirm="Please use /premium <password> first!"
 error-no-permission="You do not have permission to use this command!"
 # This message is displayed when the player tries to use a command that requires authorization.
 error-not-authorized="Please authorize first!"
+# This message is displayed when someone attempts to use a feature that is not available on MultiProxy.
+error-not-available-on-multi-proxy="This feature is not available on MultiProxy!"
 # This message is displayed when the player tries to enable autologin, but they already have it enabled.
 error-not-cracked="You have autologin enabled, disable it using /cracked!"
 # This message is displayed when the player tries to enable autologin, but their account does not exist in the Mojang database.
@@ -76,10 +81,14 @@ info-edited="Edited!"
 info-editing="Editing..."
 # This message is displayed when something is enabling.
 info-enabling="Enabling..."
+# This message is displayed when the player is kicked from a server.
+info-kick="You have been kicked from the server for the following reason: %reason%"
 # This message is displayed when the player logs in.
 info-logged-in="Logged in!"
 # This message is displayed when the player attempts to log in.
 info-logging-in="Logging in..."
+# This message is displayed when the player logs in automatically because they have enabled /premium.
+info-premium-logged-in="You have been logged in automatically!"
 # This message is displayed when the player registers.
 info-registered="Registered!"
 # This message is displayed when the player attempts to register.
@@ -88,8 +97,14 @@ info-registering="Registering..."
 info-reloaded="Reloaded!"
 # This message is displayed when something is being reloaded.
 info-reloading="Reloading..."
+# This message is displayed when the player logs in automatically because of a valid session.
+info-session-logged-in="You have been logged in automatically!"
 # This message is displayed when the player's information is requested.
-info-user="UUID: %uuid%\nPremium UUID: %premium_uuid%\nLast Seen: %last_seen%\nJoined: %joined%\n"
+info-user="UUID: %uuid%\nPremium UUID: %premium_uuid%\nLast Seen: %last_seen%\nJoined: %joined%\n2FA: %2fa%\nIP: %ip%\nLast Authenticated: %last_authenticated%"
+# This message is displayed when the player enables 2FA.
+kick-2fa-enabled="Two-factor has been enabled! Please reconnect."
+# This message is displayed when the player is kicked because they authorize with wrong password.
+kick-error-password-wrong="Wrong password!"
 # This message is displayed when the player's username is not allowed.
 # See https://github.com/kyngs/LibrePremium/wiki/Name-Validation for more information.
 kick-illegal-username="You have illegal characters in your username or/and your username is longer than 16 characters!"
@@ -117,17 +132,29 @@ kick-time-limit="You took too long to authorize!"
 # This message is displayed when the player is prompted to confirm autologin.
 prompt-confirm="You are about to enable premium autologin, please take note, that you &4WILL NOT&r be able to connect to your account from cracked client. You can turn this off later by using /cracked. To confirm this action, you have 5 minutes to run /confirmpremium"
 # This message is displayed when the player is prompted to login.
-prompt-login="Please login using: /login <password>"
+prompt-login="Please login using: &e/login &b<password> [2fa_code]"
 # This message is displayed when the player is prompted to register.
-prompt-register="Please register using: /register <password> <passwordRepeat>"
+prompt-register="Please register using: &e/register &b<password> <password>"
 # The config revision number. !!DO NOT TOUCH THIS!!
-revision=0
+revision=2
 # This subtitle is displayed when the player is prompted to login. Make sure that you have use-titles set to true in the configuration.
-sub-title-login="&bLogin"
+sub-title-login="&e/login &b<password>"
 # This subtitle is displayed when the player is prompted to register. Make sure that you have use-titles set to true in the configuration.
-sub-title-register="&bRegister"
+sub-title-register="&e/register &b<password> <password>"
 # This title is displayed when the player is prompted to login. Make sure that you have use-titles set to true in the configuration.
-title-login="&bLogin"
+title-login="&6&lLogin"
 # This title is displayed when the player is prompted to register. Make sure that you have use-titles set to true in the configuration.
-title-register="&bRegister"
+title-register="&6&lRegister"
+# This message is displayed when player has begun the 2FA enable procedure.
+totp-generating="Generating 2FA code..."
+# This message is displayed when the player attempts to finish the 2FA process, but they are not in the process of enabling 2FA.
+totp-not-awaiting="You are currently not in the process of enabling 2FA! Please type /2fa to begin the process."
+# This message is displayed when the player tries to authorize without providing a 2FA code.
+totp-not-provided="You must provide a 2FA code! Use /login <password> <2FA code>, if you lost your code, contact the admins."
+# This message is displayed when the player is prompted to scan the 2FA QR code.
+totp-show-info="Please scan the QR code on the map into your 2FA app. For example, Google Authenticator or Authy.\nWhen you are complete, please execute the /2faconfirm <code> command to finish the process.\nDisconnect to abort."
+# This message is displayed when the player tries to authorize, or finish the 2FA enablement, with a wrong 2FA code.
+totp-wrong="Wrong 2FA code!"
+# This message is displayed when the player attempts to enable 2FA with an old client.
+totp-wrong-version="You must connect with client version %low% - %high%, in order to enable 2FA. You can then connect back with old version again."
 ```
