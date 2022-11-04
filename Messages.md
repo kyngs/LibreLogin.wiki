@@ -165,6 +165,8 @@ syntax {
     user-login="<name>"
     # This message is displayed when the player attempts to migrate user with wrong syntax.
     user-migrate="<name> <newName>"
+    # This message is displayed when the player attempts to change password for other user with wrong syntax.
+    user-pass-change="<name> <newPassword>"
     # This message is displayed when the player attempts to enable premium autologin for other user with wrong syntax.
     user-premium="<name>"
     # This message is displayed when the player attempts to register other user with wrong syntax.
