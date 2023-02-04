@@ -4,12 +4,46 @@
 #  You can find more information about the format on the sponge wiki:
 #  https://docs.spongepowered.org/stable/en/server/getting-started/configuration/hocon.html
 #  ----------------------------------------------------------------------------------------
-#  LibrePremium Messages
+#  LibreLogin" Messages
 #  ----------------------------------------------------------------------------------------
 #  This file contains all of the messages used by the plugin, you are welcome to fit it to your needs.
-#  You can find more information about LibrePremium on the github page:
-#  https://github.com/kyngs/LibrePremium
+#  You can find more information about LibreLogin on the github page:
+#  https://github.com/kyngs/LibreLogin
 
+# This section contains autocompletes for commands. It is pretty large, so most people leave the defaults.
+# !!DO NOT TRANSLATE @players!! It is used to hint out all players online.
+autocomplete {
+    # This hint is displayed when the player starts typing the /2fa-confirm command.
+    "2fa-confirm"=code
+    # This hint is displayed when the player starts typing the /changepassword command.
+    change-password="oldPassword newPassword"
+    # This hint is displayed when the player starts typing the /login command.
+    login=password
+    # This hint is displayed when the player starts typing the /premium command.
+    premium=password
+    # This hint is displayed when the player starts typing the /register command.
+    register="password password"
+    # This hint is displayed when the player starts typing the /librelogin user 2fa-off command.
+    user-2fa-off="@players"
+    # This hint is displayed when the player starts typing the /librelogin user cracked command.
+    user-cracked="@players"
+    # This hint is displayed when the player starts typing the /librelogin user delete command.
+    user-delete="@players"
+    # This hint is displayed when the player starts typing the /librelogin user info command.
+    user-info="@players"
+    # This hint is displayed when the player starts typing the /librelogin user login command.
+    user-login="@players"
+    # This hint is displayed when the player starts typing the /librelogin user migrate command.
+    user-migrate="@players newName"
+    # This hint is displayed when the player starts typing the /librelogin user pass-change command.
+    user-pass-change="@players newPassword"
+    # This hint is displayed when the player starts typing the /librelogin user premium command.
+    user-premium="@players"
+    # This hint is displayed when the player starts typing the /librelogin user register command.
+    user-register="@players password"
+    # This hint is displayed when the player starts typing the /librelogin user unregister command.
+    user-unregister="@players"
+}
 # This message is displayed when the player tries to authorize again.
 error-already-authorized="You are already authorized!"
 # This message is displayed when the player tries to register again.
@@ -106,13 +140,13 @@ kick-2fa-enabled="Two-factor has been enabled! Please reconnect."
 # This message is displayed when the player is kicked because they authorize with wrong password.
 kick-error-password-wrong="Wrong password!"
 # This message is displayed when the player's username is not allowed.
-# See https://github.com/kyngs/LibrePremium/wiki/Name-Validation for more information.
+# See https://github.com/kyngs/LibreLogin/wiki/Name-Validation for more information.
 kick-illegal-username="You have illegal characters in your username or/and your username is longer than 16 characters!"
 # This message is displayed when the player's username is not in the correct case.
-# See https://github.com/kyngs/LibrePremium/wiki/Name-Validation for more information.
+# See https://github.com/kyngs/LibreLogin/wiki/Name-Validation for more information.
 kick-invalid-case-username="Please, change your username to &c%username%"
 # This occurs, when there is a profile conflict.
-# See https://github.com/kyngs/LibrePremium/wiki/Profile-Conflicts for more information.
+# See https://github.com/kyngs/LibreLogin/wiki/Profile-Conflicts for more information.
 kick-name-mismatch="Oh no! It looks like an premium user with activated auto login changed their nickname to %nickname%, therefore there are 2 colliding accounts. Please contact support immediately."
 # This message is displayed when the player is kicked because there is not any server available.
 kick-no-server="There's no available server to connect you to. Please try again later."

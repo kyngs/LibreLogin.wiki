@@ -4,11 +4,11 @@
 #  You can find more information about the format on the sponge wiki:
 #  https://docs.spongepowered.org/stable/en/server/getting-started/configuration/hocon.html
 #  ----------------------------------------------------------------------------------------
-#  LibrePremium Configuration
+#  LibreLogin Configuration
 #  ----------------------------------------------------------------------------------------
-#  This is the configuration file for LibrePremium.
-#  You can find more information about LibrePremium on the github page:
-#  https://github.com/kyngs/LibrePremium
+#  This is the configuration file for LibreLogin.
+#  You can find more information about LibreLogin on the github page:
+#  https://github.com/kyngs/LibreLogin
 
 # Commands that are allowed while the user is not authorized.
 allowed-commands-while-unauthorized=[
@@ -23,7 +23,7 @@ auto-register=false
 # This section is used for MySQL database configuration.
 database {
     # The name of the database.
-    database=librepremium
+    database=librelogin
     # The host of the database.
     host=localhost
     # The maximum lifetime of a database connection in milliseconds. Don't touch this if you don't know what you're doing.
@@ -42,17 +42,17 @@ debug=false
 # SHA-512 - More safer than SHA-256, but still not recommended. Kept for compatibility reasons.
 # BCrypt-2A - Newer, more safe, recommended
 default-crypto-provider=BCrypt-2A
-# Should we fallback players to lobby servers if the server they are on shutdowns? If set to false, they will be kicked.
+# !!THIS OPTION IS IRRELEVANT WHEN USING PAPER!! Should we fallback players to lobby servers if the server they are on shutdowns? If set to false, they will be kicked.
 fallback=true
 # Kick the player, if the password is wrong.
 kick-on-wrong-password=false
-# The limbos, players should be sent to, when not authenticated. THIS SERVER MUST BE REGISTERED IN THE PROXY CONFIG
+# The authentication servers/worlds, players should be sent to, when not authenticated. On Paper, players will be spawned on the world spawn. THIS SERVERS MUST BE REGISTERED IN THE PROXY CONFIG. IN CASE OF PAPER, THE WORLDS MUST EXIST.
 limbo=[
     limbo0,
     limbo1
 ]
 # This is used for migrating the database from other plugins.
-# Please see the wiki for further information: https://github.com/kyngs/LibrePremium/wiki/Database-Migration
+# Please see the wiki for further information: https://github.com/kyngs/LibreLogin/wiki/Database-Migration
 migration {
     old-database {
         # The name of the old database.
@@ -85,24 +85,27 @@ milliseconds-to-refresh-notification=10000
 # The minimum length of a password. Set to negative to disable.
 minimum-password-length=-1
 # Sets which method should be used for creating fixed UUID when a new player is created.
-# See the wiki for further information: https://github.com/kyngs/LibrePremium/wiki/UUID-Creators
+# See the wiki for further information: https://github.com/kyngs/LibreLogin/wiki/UUID-Creators
 # Available Creators:
 # RANDOM - Generates a random UUID
 # CRACKED - Generates a UUID based on the player's name, the same method as if the server was in offline mode
 # MOJANG - If the player exists in the Mojang's database, it will be used. Otherwise, CRACKED will be used.
-new-uuid-creator=RANDOM
-# The servers player should be sent to when they are authenticated. THE SERVERS MUST BE REGISTERED IN THE PROXY CONFIG.
-# The configuration allows configuring forced hosts; the servers in "root" are used when players do not connect from a forced host. Use § instead of dots.
-# See: https://github.com/kyngs/LibrePremium/wiki/Configuring-Forced-Hosts
+new-uuid-creator=CRACKED
+# !!WHEN USING PAPER, PUT ALL WORLDS UNDER "root"!!
+# On Paper, players will be spawned on the world spawn.
+# 
+# The servers/worlds player should be sent to when they are authenticated. THE SERVERS MUST BE REGISTERED IN THE PROXY CONFIG. IN CASE OF PAPER, THE WORLDS MUST EXIST.
+# The configuration allows configuring forced hosts; the servers/worlds in "root" are used when players do not connect from a forced host. Use § instead of dots.
+# See: https://github.com/kyngs/LibreLogin/wiki/Configuring-Forced-Hosts
 pass-through {
     root=[
         lobby1,
         lobby0
     ]
 }
-# Should we ping servers to check if they are online, and get their player count? If you disable this, the pinging servers message will still appear in the console, even though the servers will not be pinged.
+# !!THIS OPTION IS IRRELEVANT WHEN USING PAPER!! Should we ping servers to check if they are online, and get their player count? If you disable this, the pinging servers message will still appear in the console, even though the servers will not be pinged.
 ping-servers=true
-# Should we remember the last server a player was on? This is not recommended for large networks.
+# Should we remember the last server/world a player was on? This is not recommended for large networks.
 remember-last-server=false
 # The config revision number. !!DO NOT TOUCH THIS!!
 revision=3
@@ -113,13 +116,13 @@ session-timeout=604800
 # This section is used for 2FA configuration.
 # !! YOU MUST HAVE PROTOCOLIZE INSTALLED FOR THIS TO WORK !!
 # 
-# You can find more information on the wiki: https://github.com/kyngs/LibrePremium/wiki/2FA
+# You can find more information on the wiki: https://github.com/kyngs/LibreLogin/wiki/2FA
 totp {
     # Should we enable TOTP-Based Two-Factor Authentication? If you don't know what this is, this is the 2FA used in applications like Google Authenticator etc.
-    # I heavily suggest you to read this wiki page: https://github.com/kyngs/LibrePremium/wiki/2FA
+    # I heavily suggest you to read this wiki page: https://github.com/kyngs/LibreLogin/wiki/2FA
     enabled=true
     # The label to be displayed in the 2FA app. Change this to your network name.
-    label="LibrePremium Network"
+    label="LibreLogin Network"
 }
 # Whether or not to use titles when player is awaiting authentication.
 use-titles=true
