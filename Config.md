@@ -22,18 +22,30 @@ allowed-commands-while-unauthorized=[
 auto-register=false
 # This section is used for MySQL database configuration.
 database {
-    # The name of the database.
-    database=librelogin
-    # The host of the database.
-    host=localhost
-    # The maximum lifetime of a database connection in milliseconds. Don't touch this if you don't know what you're doing.
-    max-life-time=600000
-    # The password of the database.
-    password=""
-    # The port of the database.
-    port=3306
-    # The user of the database.
-    user=root
+    properties {
+        mysql {
+            # The name of the database.
+            database=librelogin
+            # The host of the database.
+            host=localhost
+            # The maximum lifetime of a database connection in milliseconds. Don't touch this if you don't know what you're doing.
+            max-life-time=600000
+            # The password of the database.
+            password=""
+            # The port of the database.
+            port=3306
+            # The user of the database.
+            user=root
+        }
+        sqlite {
+            # Path to SQLite database file. Relative to plugin datafolder.
+            path="user-data.db"
+        }
+    }
+    # The type of the database. Built-in types:
+    # librelogin-mysql - MySQL database, you must fill out the mysql section below.
+    # librelogin-sqlite - SQLite database, default file is "database.db", you can change it in the sqlite section below.
+    type=librelogin-sqlite
 }
 # Should we enable debug mode? This will print out debug messages to the console.
 debug=false
@@ -55,27 +67,38 @@ limbo=[
 # Please see the wiki for further information: https://github.com/kyngs/LibreLogin/wiki/Database-Migration
 migration {
     old-database {
-        # The name of the old database.
-        database=""
-        # The host of the old database.
-        host=localhost
-        # The password of the old database.
-        password=""
-        # The port of the old database.
-        port=3306
-        # The table of the old database.
-        table=user-data
-        # The user of the old database.
-        user=root
+        mysql {
+            # The name of the database.
+            database=librelogin
+            # The host of the database.
+            host=localhost
+            # The maximum lifetime of a database connection in milliseconds. Don't touch this if you don't know what you're doing.
+            max-life-time=600000
+            # The password of the database.
+            password=""
+            # The port of the database.
+            port=3306
+            # The table of the old database.
+            table=user-data
+            # The user of the database.
+            user=root
+        }
+        sqlite {
+            # Path to SQLite database file. Relative to plugin datafolder.
+            path="user-data.db"
+        }
     }
     # Migrate the database on the next startup.
     on-next-startup=false
     # The type of the migration. Available Types:
-    # JPremium - Can convert from JPremium SHA256 and BCrypt
-    # AuthMe - Can convert from AuthMe BCrypt and SHA256
-    # Aegis - Can convert from Aegis BCrypt
-    # DBA-SHA-512 - Can convert from DynamicBungeeAuth, which was configured to use SHA-512
-    type=""
+    # jpremium-mysql - Can convert from MySQL JPremium SHA256 and BCrypt
+    # authme-mysql - Can convert from MySQL AuthMe BCrypt and SHA256
+    # authme-sqlite - Can convert from SQLite AuthMe BCrypt and SHA256
+    # aegis-mysql - Can convert from MySQL Aegis BCrypt
+    # dba-mysql - Can convert from MySQL DynamicBungeeAuth, which was configured to use SHA-512
+    # librelogin-mysql - Can convert from MySQL LibreLogin, useful for migrating to a different database
+    # librelogin-sqlite - Can convert from SQLite LibreLogin, useful for migrating to a different database
+    type=authme-sqlite
 }
 # This specifies how often players should be notified when not authenticated. Set to negative to disable.
 # This includes (but is not limited to):
@@ -96,7 +119,7 @@ new-uuid-creator=CRACKED
 # 
 # The servers/worlds player should be sent to when they are authenticated. THE SERVERS MUST BE REGISTERED IN THE PROXY CONFIG. IN CASE OF PAPER, THE WORLDS MUST EXIST.
 # The configuration allows configuring forced hosts; the servers/worlds in "root" are used when players do not connect from a forced host. Use § instead of dots.
-# See: https://github.com/kyngs/LibreLogin/wiki/Configuring-Forced-Hosts
+# See: https://github.com/kyngs/LibrePremium/wiki/Configuring-Servers
 pass-through {
     root=[
         lobby1,
@@ -108,7 +131,7 @@ ping-servers=true
 # Should we remember the last server/world a player was on? This is not recommended for large networks.
 remember-last-server=false
 # The config revision number. !!DO NOT TOUCH THIS!!
-revision=3
+revision=4
 # Sets the login/register time limit in seconds. Set to negative to disable.
 seconds-to-authorize=-1
 # Defines a time in seconds after a player's session expires. Default value is one week (604800 seconds). Set to zero or less to disable sessions.
