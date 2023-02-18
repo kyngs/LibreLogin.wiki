@@ -14,6 +14,7 @@
 This is a quick guide to explain how to migrate databases
 
 Locate the following section in config.conf and fill it out:
+```hocon
 # This is used for migrating the database from other plugins.
 # Please see the wiki for further information: https://github.com/kyngs/LibreLogin/wiki/Database-Migration
 migration {
@@ -51,6 +52,7 @@ migration {
     # librelogin-sqlite - Can convert from SQLite LibreLogin, useful for migrating to a different database
     type=authme-sqlite
 }
+```
 After you do this, restart the proxy, on startup, you should see status messages in the log.
 
 After the migration is complete, shut down the proxy and set on-next-startup to false.
