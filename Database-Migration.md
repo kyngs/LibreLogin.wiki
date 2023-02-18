@@ -14,32 +14,43 @@
 This is a quick guide to explain how to migrate databases
 
 Locate the following section in config.conf and fill it out:
-```hocon
+# This is used for migrating the database from other plugins.
+# Please see the wiki for further information: https://github.com/kyngs/LibreLogin/wiki/Database-Migration
 migration {
     old-database {
-        # The name of the old database.
-        database=""
-        # The host of the old database.
-        host=localhost
-        # The password of the old database.
-        password=""
-        # The port of the old database.
-        port=3306
-        # The table of the old database.
-        table=user-data
-        # The user of the old database.
-        user=root
+        mysql {
+            # The name of the database.
+            database=librelogin
+            # The host of the database.
+            host=localhost
+            # The maximum lifetime of a database connection in milliseconds. Don't touch this if you don't know what you're doing.
+            max-life-time=600000
+            # The password of the database.
+            password=""
+            # The port of the database.
+            port=3306
+            # The table of the old database.
+            table=user-data
+            # The user of the database.
+            user=root
+        }
+        sqlite {
+            # Path to SQLite database file. Relative to plugin datafolder.
+            path="user-data.db"
+        }
     }
     # Migrate the database on the next startup.
     on-next-startup=false
     # The type of the migration. Available Types:
-    # JPremium - Can convert from JPremium SHA256
-    # AuthMe - Can convert from AuthMe BCrypt and SHA256
-    # Aegis - Can convert from Aegis BCrypt
-    # DBA-SHA-512 - Can convert from DynamicBungeeAuth, which was configured to use SHA-512
-    type=""
+    # jpremium-mysql - Can convert from MySQL JPremium SHA256 and BCrypt
+    # authme-mysql - Can convert from MySQL AuthMe BCrypt and SHA256
+    # authme-sqlite - Can convert from SQLite AuthMe BCrypt and SHA256
+    # aegis-mysql - Can convert from MySQL Aegis BCrypt
+    # dba-mysql - Can convert from MySQL DynamicBungeeAuth, which was configured to use SHA-512
+    # librelogin-mysql - Can convert from MySQL LibreLogin, useful for migrating to a different database
+    # librelogin-sqlite - Can convert from SQLite LibreLogin, useful for migrating to a different database
+    type=authme-sqlite
 }
-```
 After you do this, restart the proxy, on startup, you should see status messages in the log.
 
 After the migration is complete, shut down the proxy and set on-next-startup to false.
