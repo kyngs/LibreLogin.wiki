@@ -4,6 +4,7 @@
   - [[Automatic and Manual Name Migration]]
   - [[2FA]]
   - [[Floodgate]]
+  - [[Sessions]]
 ## Commands
   - [[Authorization Commands]]
   - [[Premium Commands]]

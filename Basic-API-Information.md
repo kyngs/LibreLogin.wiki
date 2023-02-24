@@ -1,7 +1,8 @@
-LibrePremium offers a vast API, which allows you to fit LibrePremium exactly to your needs. If you are clueless about what something does, fill up an issue, I will try to answer it ASAP.
+LibreLogin offers a vast API, which allows you to fit LibreLogin exactly to your needs. If you are clueless about what something does, fill up an issue, I will try to answer it ASAP.
 
 # Obtaining
-We are currently on JitPack. Check their [site](https://jitpack.io/#kyngs/LibrePremium/) for further info.
+We are currently on JitPack. Check their [site](https://jitpack.io/#kyngs/LibreLogin/) for further info.
+<br>
 Do not forget to mark the dependency as provided, or compileOnly for Gradle.
 
 # Getting The Instance

@@ -1,4 +1,4 @@
-LibrePremium makes sure that players who enter have a valid username, and enforces a case-insensitivity policy.
+LibreLogin makes sure that players who enter have a valid username, and enforces a case-insensitivity policy.
 
 Currently, a name must:
  - Be shorter than 17 characters

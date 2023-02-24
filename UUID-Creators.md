@@ -1,4 +1,4 @@
-LibrePremium Offers three UUID creators, each has its benefits and drawbacks.<br>
+LibreLogin Offers three UUID creators, each has its benefits and drawbacks.<br>
 **These only apply to new players.**
 
 # RANDOM

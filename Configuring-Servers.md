@@ -1,9 +1,9 @@
-Since version **0.12.0** LibrePremium allows configuring forced hosts. When you open the configuration for the first time, the section will look something like this:
+Since version **0.12.0** LibreLogin allows configuring forced hosts. When you open the configuration for the first time, the section will look something like this:
 
 ```hocon
 # The servers player should be sent to when they are authenticated. THE SERVERS MUST BE REGISTERED IN THE PROXY CONFIG.
 # The configuration allows configuring forced hosts; the servers in "root" are used when players do not connect from a forced host. Use § instead of dots.
-# See: https://github.com/kyngs/LibrePremium/wiki/Configuring-Forced-Hosts
+# See: https://github.com/kyngs/LibreLogin/wiki/Configuring-Forced-Hosts
 pass-through {
     root=[
         lobby1,
@@ -25,7 +25,7 @@ The example shows a situation where players connecting from **"bedwars.myserver.
 ```hocon
 # The servers player should be sent to when they are authenticated. THE SERVERS MUST BE REGISTERED IN THE PROXY CONFIG.
 # The configuration allows configuring forced hosts; the servers in "root" are used when players do not connect from a forced host. Use § instead of dots.
-# See: https://github.com/kyngs/LibrePremium/wiki/Configuring-Forced-Hosts
+# See: https://github.com/kyngs/LibreLogin/wiki/Configuring-Forced-Hosts
 pass-through {
     root=[
         lobby1,
