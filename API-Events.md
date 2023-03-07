@@ -13,5 +13,5 @@ eventProvider.subscribe(PasswordChangeEvent.class, event -> {
 ```
 
 ## Provided Events
-All events are documented, check the [events package](https://github.com/kyngs/LibrePremium/tree/master/Plugin/src/main/java/xyz/kyngs/librepremium/api/event/events) for further details.
+All events are documented, check the [events package](https://github.com/kyngs/LibrePremium/tree/master/Plugin/src/main/java/xyz/kyngs/librelogin/api/event/events) for further details.
 
