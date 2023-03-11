@@ -161,6 +161,9 @@ kick-premium-error-undefined="There was some issue while communicating with Moja
 kick-premium-info-disabled="Autologin disabled!"
 # This message is displayed when the player enables autologin, they need to be kicked.
 kick-premium-info-enabled="Autologin enabled!"
+# This message is displayed when the player's username is too short.
+# See the configuration key "minimum-username-length" for more information.
+kick-short-username="Your username is too short! The minimum length is %length% letters."
 # This message is displayed when the player takes too long to authorize. (You can specify this time limit in the config file)
 kick-time-limit="You took too long to authorize!"
 # This message is displayed when the player is prompted to confirm autologin.

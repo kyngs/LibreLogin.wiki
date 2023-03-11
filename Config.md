@@ -107,6 +107,8 @@ migration {
 milliseconds-to-refresh-notification=10000
 # The minimum length of a password. Set to negative to disable.
 minimum-password-length=-1
+# The minimum length the player's name can have. Only applies to new players, set to 0 or lower to disable.
+minimum-username-length=-1
 # Sets which method should be used for creating fixed UUID when a new player is created.
 # See the wiki for further information: https://github.com/kyngs/LibreLogin/wiki/UUID-Creators
 # Available Creators:
