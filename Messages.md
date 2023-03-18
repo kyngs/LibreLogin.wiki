@@ -25,6 +25,8 @@ autocomplete {
     register="password password"
     # This hint is displayed when the player starts typing the /librelogin user 2fa-off command.
     user-2fa-off="@players"
+    # This hint is displayed when the player starts typing the /librelogin user alts command.
+    user-alts="@players"
     # This hint is displayed when the player starts typing the /librelogin user cracked command.
     user-cracked="@players"
     # This hint is displayed when the player starts typing the /librelogin user delete command.
@@ -103,6 +105,13 @@ error-unknown="An unknown error occurred! Check console for further information.
 error-unknown-command="Unknown command!"
 # This message is displayed when someone attempts to refer an unknown user.
 error-unknown-user="This user does not exist!"
+# This message is displayed when the player executes /librelogin about.
+# !! Clearing this message, or somehow making the command unexecutable is not only cringe, but also considered a violation of the license. !!
+info-about="This server is running FOSS authentication plugin, LibreLogin.\nVersion: %version%\nAuthors: kyngs, and other contributors\nSource: https://github.com/kyngs/LibreLogin\nLicense: Mozilla Public License 2.0"
+# This message is displayed when the player has alts.
+info-alts="There are %count% players with the same IP address:"
+# This message is displayed when the player has alts.
+info-alts-entry="- %name% (last seen: %last_seen%)"
 # This message is displayed when something has been deleted.
 info-deleted="Deleted!"
 # This message is displayed when something is being deleted.
@@ -121,6 +130,8 @@ info-kick="You have been kicked from the server for the following reason: %reaso
 info-logged-in="Logged in!"
 # This message is displayed when the player attempts to log in.
 info-logging-in="Logging in..."
+# This message is displayed when the player has no alts.
+info-no-alts="There are no other players with the same IP address."
 # This message is displayed when the player logs in automatically because they have enabled /premium.
 info-premium-logged-in="You have been logged in automatically!"
 # This message is displayed when the player registers.
@@ -192,6 +203,8 @@ syntax {
     register="<password> <passwordRepeat>"
     # This message is displayed when the player attempts to disable 2FA for other user with wrong syntax.
     user-2fa-off="<name>"
+    # This message is displayed when the player attempts to get alts of other user with wrong syntax.
+    user-alts="<name>"
     # This message is displayed when the player attempts to disable premium autologin for other user with wrong syntax.
     user-cracked="<name>"
     # This message is displayed when the player attempts to delete user with wrong syntax.
