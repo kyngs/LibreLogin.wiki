@@ -39,3 +39,9 @@
 
 ### 2FAOff
 `/librelogin user 2faoff <name>` - Disables the user's 2FA - **librepremium.user.2faoff**
+
+### PassChange
+`/librelogin user pass-change <name> <password>` - Changes the user's password - **librepremium.user.pass-change**
+
+### Alts
+`/librelogin user alts <name>` - Shows other accounts that use the same IP, beware that in some cases even entire villages (consisting of hundreds of people) can have the same IP. - **librelogin.user.alts**
