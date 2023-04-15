@@ -63,6 +63,18 @@ limbo=[
     limbo0,
     limbo1
 ]
+# !!WHEN USING PAPER, PUT ALL WORLDS UNDER "root"!!
+# On Paper, players will be spawned on the world spawn.
+# 
+# The servers/worlds player should be sent to when they are authenticated. THE SERVERS MUST BE REGISTERED IN THE PROXY CONFIG. IN CASE OF PAPER, THE WORLDS MUST EXIST.
+# The configuration allows configuring forced hosts; the servers/worlds in "root" are used when players do not connect from a forced host. Use § instead of dots.
+# See: https://github.com/kyngs/LibrePremium/wiki/Configuring-Servers
+lobby {
+    root=[
+        lobby1,
+        lobby0
+    ]
+}
 # This is used for migrating the database from other plugins.
 # Please see the wiki for further information: https://github.com/kyngs/LibreLogin/wiki/Database-Migration
 migration {
@@ -116,24 +128,12 @@ minimum-username-length=-1
 # CRACKED - Generates a UUID based on the player's name, the same method as if the server was in offline mode
 # MOJANG - If the player exists in the Mojang's database, it will be used. Otherwise, CRACKED will be used.
 new-uuid-creator=CRACKED
-# !!WHEN USING PAPER, PUT ALL WORLDS UNDER "root"!!
-# On Paper, players will be spawned on the world spawn.
-# 
-# The servers/worlds player should be sent to when they are authenticated. THE SERVERS MUST BE REGISTERED IN THE PROXY CONFIG. IN CASE OF PAPER, THE WORLDS MUST EXIST.
-# The configuration allows configuring forced hosts; the servers/worlds in "root" are used when players do not connect from a forced host. Use § instead of dots.
-# See: https://github.com/kyngs/LibrePremium/wiki/Configuring-Servers
-pass-through {
-    root=[
-        lobby1,
-        lobby0
-    ]
-}
 # !!THIS OPTION IS IRRELEVANT WHEN USING PAPER!! Should we ping servers to check if they are online, and get their player count? If you disable this, the pinging servers message will still appear in the console, even though the servers will not be pinged.
 ping-servers=true
 # Should we remember the last server/world a player was on? This is not recommended for large networks.
 remember-last-server=false
 # The config revision number. !!DO NOT TOUCH THIS!!
-revision=4
+revision=5
 # Sets the login/register time limit in seconds. Set to negative to disable.
 seconds-to-authorize=-1
 # Defines a time in seconds after a player's session expires. Default value is one week (604800 seconds). Set to zero or less to disable sessions.
