@@ -129,7 +129,7 @@ minimum-username-length=-1
 # MOJANG - If the player exists in the Mojang's database, it will be used. Otherwise, CRACKED will be used.
 new-uuid-creator=CRACKED
 # !!THIS OPTION IS IRRELEVANT WHEN USING PAPER!! Should we ping servers to check if they are online, and get their player count? If you disable this, the pinging servers message will still appear in the console, even though the servers will not be pinged.
-ping-servers=true
+ping-servers=false
 # Should we remember the last server/world a player was on? This is not recommended for large networks.
 remember-last-server=false
 # The config revision number. !!DO NOT TOUCH THIS!!
