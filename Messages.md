@@ -83,6 +83,8 @@ error-occupied-user="This username is already occupied!"
 error-password-corrupted="Your password is corrupted, please contact an administrator!"
 # This message is displayed when the player tries to register with different passwords.
 error-password-not-match="Passwords do not match!"
+# This message is displayed when the player tries to register with a password that is too long.
+error-password-too-long="The password is too long!"
 # This message is displayed when the player tries to authorize with wrong password.
 error-password-wrong="Wrong password!"
 # This message is displayed when someone attempts to refer an authenticated player.
