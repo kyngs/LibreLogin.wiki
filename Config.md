@@ -15,7 +15,10 @@ allowed-commands-while-unauthorized=[
     login,
     register,
     "2fa",
-    "2faconfirm"
+    "2faconfirm",
+    l,
+    log,
+    reg
 ]
 # Should we automatically register all players with a premium nickname?
 # !!CRACKED PLAYERS WILL NOT BE ABLE TO REGISTER PREMIUM USERNAMES!!
