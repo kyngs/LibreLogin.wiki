@@ -147,6 +147,8 @@ session-timeout=604800
 # 
 # You can find more information on the wiki: https://github.com/kyngs/LibreLogin/wiki/2FA
 totp {
+    # The delay in milliseconds until player is given a map to scan the QR code. Increase this value if the map disappears too quickly.
+    delay=1000
     # Should we enable TOTP-Based Two-Factor Authentication? If you don't know what this is, this is the 2FA used in applications like Google Authenticator etc.
     # I heavily suggest you to read this wiki page: https://github.com/kyngs/LibreLogin/wiki/2FA
     enabled=true

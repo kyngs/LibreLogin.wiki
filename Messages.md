@@ -121,6 +121,10 @@ info-deleted="Deleted!"
 info-deleting="Deleting..."
 # This message is displayed when something is disabling.
 info-disabling="Disabling..."
+# This message is displayed when a user executes /librelogin dump.
+info-dumped="Dump saved to %file%!"
+# This message is displayed when a user executes /librelogin dump.
+info-dumping="Creating dump..."
 # This message is displayed when something has been edited.
 info-edited="Edited!"
 # This message is displayed when something is being edited.
