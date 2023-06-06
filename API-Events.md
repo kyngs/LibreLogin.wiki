@@ -1,9 +1,11 @@
 All event handling is done via EventProvider which can be obtained from LibrePremiumPlugin.
 
 # Subscribing
-The subscribe method requires you to specify the class (must be an interface) and the action. Example:
+The subscribe method requires you to specify the type you can obtain from the class EventTypes and the action. Example:
 ```java
-eventProvider.subscribe(PasswordChangeEvent.class, event -> {
+var eventTypes = eventProvider.getTypes()
+
+eventProvider.subscribe(eventTypes.passwordChange, event -> {
     var old = event.getOldPassword();
     
     var newPassword = event.getUser().getHashedPassword();
