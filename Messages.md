@@ -63,6 +63,8 @@ error-from-floodgate="You can't use this command from Floodgate!"
 error-invalid-syntax="Usage: <c2>{command}</c2> <c3>{syntax}</c3>"
 # This message is displayed when the player tries to run /premiumconfirm, before running /premium.
 error-no-confirm="Please use /premium <password> first!"
+# This message is displayed when the player tries to change password without having one.
+error-no-password="You don't have a password. You can try using /cracked to disable autologin, and then register."
 # This message is displayed when the player does not have permission to use a command.
 error-no-permission="You do not have permission to use this command!"
 # This message is displayed when the player tries to use a command that requires authorization.
