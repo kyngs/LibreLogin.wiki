@@ -36,6 +36,20 @@ database {
             # The password of the database.
             password=""
             # The port of the database.
+            port=5432
+            # The user of the database.
+            user=root
+        }
+        postgresql {
+            # The name of the database.
+            database=librelogin
+            # The host of the database.
+            host=localhost
+            # The maximum lifetime of a database connection in milliseconds. Don't touch this if you don't know what you're doing.
+            max-life-time=600000
+            # The password of the database.
+            password=""
+            # The port of the database.
             port=3306
             # The user of the database.
             user=root
@@ -47,6 +61,7 @@ database {
     }
     # The type of the database. Built-in types:
     # librelogin-mysql - MySQL database, you must fill out the mysql section below.
+    # librelogin-postgresql - PostgreSQL database, you must fill out the postgresql section below.
     # librelogin-sqlite - SQLite database, default file is "database.db", you can change it in the sqlite section below.
     type=librelogin-sqlite
 }
@@ -60,6 +75,10 @@ debug=false
 default-crypto-provider=BCrypt-2A
 # !!THIS OPTION IS IRRELEVANT WHEN USING PAPER!! Should we fallback players to lobby servers if the server they are on shutdowns? If set to false, they will be kicked.
 fallback=true
+# Sets the maximum amount of accounts that can be registered from the same IP address.
+# Set to zero or less to disable.
+# !!THIS IS NOT RECOMMENDED!! Due to the lack of IPv4 addresses, sometimes even entire villages share the same IP address.
+ip-limit=-1
 # Kick the player, if the password is wrong.
 kick-on-wrong-password=false
 # The authentication servers/worlds, players should be sent to, when not authenticated. On Paper, players will be spawned on the world spawn. THIS SERVERS MUST BE REGISTERED IN THE PROXY CONFIG. IN CASE OF PAPER, THE WORLDS MUST EXIST.
@@ -93,9 +112,23 @@ migration {
             # The password of the database.
             password=""
             # The port of the database.
-            port=3306
+            port=5432
             # The table of the old database.
             table=user-data
+            # The user of the database.
+            user=root
+        }
+        postgresql {
+            # The name of the database.
+            database=librelogin
+            # The host of the database.
+            host=localhost
+            # The maximum lifetime of a database connection in milliseconds. Don't touch this if you don't know what you're doing.
+            max-life-time=600000
+            # The password of the database.
+            password=""
+            # The port of the database.
+            port=3306
             # The user of the database.
             user=root
         }

@@ -165,6 +165,9 @@ kick-illegal-username="You have illegal characters in your username or/and your 
 # This message is displayed when the player's username is not in the correct case.
 # See https://github.com/kyngs/LibreLogin/wiki/Name-Validation for more information.
 kick-invalid-case-username="Please, change your username to &c%username%"
+# This message is displayed when the player's IP has reached the maximum amount of accounts.
+# See the configuration key "ip-limit" for more information.
+kick-ip-limit="You have reached the maximum amount of accounts per IP!"
 # This occurs, when there is a profile conflict.
 # See https://github.com/kyngs/LibreLogin/wiki/Profile-Conflicts for more information.
 kick-name-mismatch="Oh no! It looks like an premium user with activated auto login changed their nickname to %nickname%, therefore there are 2 colliding accounts. Please contact support immediately."
