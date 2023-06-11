@@ -1,20 +1,20 @@
 LibreLogin offers a vast API, which allows you to fit LibreLogin exactly to your needs. If you are clueless about what something does, fill up an issue, and I will try to answer it ASAP.
 
 # Obtaining
-Firstly you need to add our repo.
-Gradle (KTS):
+## Adding the repository
+### Gradle (KTS):
 ```gradle
 maven {
     url = uri("https://repo.kyngs.xyz/public")
 }
 ```
-Gradle (Groovy):
+### Gradle (Groovy):
 ```gradle
 maven {
     url "https://repo.kyngs.xyz/public"
 }
 ```
-Maven:
+### Maven:
 ```xml
 <repository>
   <id>kyngs-repo-public</id>
@@ -22,19 +22,35 @@ Maven:
   <url>https://repo.kyngs.xyz/public</url>
 </repository>
 ```
-
-Then you need to add the artifact.
-
+## Adding the artifact
+**Substitute <version> for the version you want to depend on.** [You can browse available **releases** here](https://repo.kyngs.xyz/#/releases/xyz/kyngs/librelogin/API), [or you can browse available **snapshots** (dev builds) here.](https://repo.kyngs.xyz/#/snapshots/xyz/kyngs/librelogin/API)
+### Gradle (KTS):
+```gradle
+compileOnly("xyz.kyngs.librelogin:API:<version>")
+```
+### Gradle (Groovy):
+```gradle
+compileOnly "xyz.kyngs.librelogin:API:<version>"
+```
+### Maven
+```xml
+<dependency>
+  <groupId>xyz.kyngs.librelogin</groupId>
+  <artifactId>API</artifactId>
+  <version><version></version>
+  <scope>provided</scope>
+</dependency>
+```
 
 # I am writing a plugin for...
 
-## Paper, Purpur, etc.
+### Paper, Purpur, etc.
 You must declare "LibreLogin" as a dependency in your plugin.yml. Then you can get the API instance:
 ```java
 var api = ((LibreLoginProvider<Player, World>) Bukkit.getPluginManager().getPlugin("LibreLogin")).getLibreLogin();
 ```
 
-## Velocity
+### Velocity
 You must declare "librelogin" as a dependency in your plugin annotation. Then you can get the API instance:
 ```java
 var api = ((LibreLoginProvider<Player, RegisteredServer>) server.getPluginManager().getPlugin("librelogin").orElseThrow().getInstance().orElseThrow()).getLibreLogin();
