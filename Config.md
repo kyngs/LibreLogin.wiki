@@ -188,6 +188,8 @@ totp {
     # The label to be displayed in the 2FA app. Change this to your network name.
     label="LibreLogin Network"
 }
+# Whether or not to use action bar when player is awaiting authentication.
+use-action-bar=false
 # Whether or not to use titles when player is awaiting authentication.
 use-titles=true
 ```

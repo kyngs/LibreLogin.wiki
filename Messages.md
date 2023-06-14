@@ -11,6 +11,10 @@
 #  You can find more information about LibreLogin on the github page:
 #  https://github.com/kyngs/LibreLogin
 
+# This actionbar is displayed when the player is prompted to login. Make sure that you have use-action-bar set to true in the configuration.
+action-bar-login="&e/login &b<password>"
+# This actionbar is displayed when the player is prompted to register. Make sure that you have use-action-bar set to true in the configuration.
+action-bar-register="&e/register &b<password> <password>"
 # This section contains autocompletes for commands. It is pretty large, so most people leave the defaults.
 # !!DO NOT TRANSLATE @players!! It is used to hint out all players online.
 autocomplete {
