@@ -98,6 +98,20 @@ lobby {
         lobby0
     ]
 }
+mail {
+    # Should we enable the email password recovery feature?
+    enabled=false
+    # The host of the SMTP server.
+    host="smtp.gmail.com"
+    # The password used to login to the SMTP server. We highly recommend you use a unique one-time password for this.
+    password=password
+    # The port of the SMTP server.
+    port=587
+    # The sender of the email.
+    sender="LibreLogin Network"
+    # The username used to login to the SMTP server.
+    username=username
+}
 # This is used for migrating the database from other plugins.
 # Please see the wiki for further information: https://github.com/kyngs/LibreLogin/wiki/Database-Migration
 migration {
@@ -170,7 +184,7 @@ ping-servers=false
 # Should we remember the last server/world a player was on? This is not recommended for large networks.
 remember-last-server=false
 # The config revision number. !!DO NOT TOUCH THIS!!
-revision=5
+revision=6
 # Sets the login/register time limit in seconds. Set to negative to disable.
 seconds-to-authorize=-1
 # Defines a time in seconds after a player's session expires. Default value is one week (604800 seconds). Set to zero or less to disable sessions.

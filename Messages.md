@@ -22,12 +22,20 @@ autocomplete {
     "2fa-confirm"=code
     # This hint is displayed when the player starts typing the /changepassword command.
     change-password="oldPassword newPassword"
+    # This hint is displayed when the player starts typing the /confirmpasswordreset command.
+    confirm-password-reset="code newPassword newPassword"
+    # This hint is displayed when the player starts typing the /librelogin email test command.
+    email-test=address
     # This hint is displayed when the player starts typing the /login command.
     login=password
     # This hint is displayed when the player starts typing the /premium command.
     premium=password
     # This hint is displayed when the player starts typing the /register command.
     register="password password"
+    # This hint is displayed when the player starts typing the /resetpassword command.
+    reset-password=""
+    # This hint is displayed when the player starts typing the /setemail command.
+    set-email="address password"
     # This hint is displayed when the player starts typing the /librelogin user 2fa-off command.
     user-2fa-off="@players"
     # This hint is displayed when the player starts typing the /librelogin user alts command.
@@ -50,7 +58,17 @@ autocomplete {
     user-register="@players password"
     # This hint is displayed when the player starts typing the /librelogin user unregister command.
     user-unregister="@players"
+    # This hint is displayed when the player starts typing the /verifyemail command.
+    verify-email=code
 }
+# This email is sent to the player when they request to reset their password. You can insert any HTML code into this message.
+email-password-reset-content="Hello %name%!<br>\nYou (from IP %ip%) have requested to reset your password on %server%.<br>\nIf you did not request this, please ignore this email.<br>\nTo confirm this action, please <b>run the following command in-game: </b><br>\n<b><code><h1>/confirmpasswordreset %code%</h1></code></b><br>\n"
+# This is the subject of the email sent to the player when they request to reset their password.
+email-password-reset-subject="Reset your password on %server%"
+# This email is sent to the player when they request to add a recovery email. You can insert any HTML code into this message.
+email-verification-content="Hello %name%!<br>\nYou have requested to add a recovery email on %server%.<br>\nIf you did not request this, please ignore this email.<br>\nTo confirm this action, please <b>run the following command in-game: </b><br>\n<b><code><h1>/verifyemail %code%</h1></code></b><br>\n"
+# This is the subject of the email sent to the player when they request to add a recovery email.
+email-verification-subject="Verify your email on %server%"
 # This message is displayed when the player tries to authorize again.
 error-already-authorized="You are already authorized!"
 # This message is displayed when the player tries to register again.
@@ -65,10 +83,20 @@ error-forbidden-password="The password is too short and/or is not allowed!"
 error-from-floodgate="You can't use this command from Floodgate!"
 # This message is displayed when the player uses a command with invalid syntax.
 error-invalid-syntax="Usage: <c2>{command}</c2> <c3>{syntax}</c3>"
+# This message is displayed when the player tries to send a mail, but it fails to send.
+error-mail-not-sent="Failed to send email, perhaps you typed your address wrong? If you are sure that you typed it correctly, please contact an administrator."
+# This message is displayed when the player tries to send mail too fast.
+error-mail-throttle="You are sending emails too fast! Please wait a bit."
 # This message is displayed when the player tries to run /premiumconfirm, before running /premium.
 error-no-confirm="Please use /premium <password> first!"
+# This message is displayed when the player tries to recover their password, but they don't have a recovery email set.
+error-no-email="You don't have a recovery email set!"
+# This message is displayed when the player tries to run /mailconfirm, before running /mail.
+error-no-mail-confirm="Please use /setemail <email> <password> first!"
 # This message is displayed when the player tries to change password without having one.
 error-no-password="You don't have a password. You can try using /cracked to disable autologin, and then register."
+# This message is displayed when the player tries to run /resetpasswordconfirm, before running /resetpassword.
+error-no-password-reset="Please use /resetpassword first!"
 # This message is displayed when the player does not have permission to use a command.
 error-no-permission="You do not have permission to use this command!"
 # This message is displayed when the player tries to use a command that requires authorization.
@@ -89,6 +117,8 @@ error-occupied-user="This username is already occupied!"
 error-password-corrupted="Your password is corrupted, please contact an administrator!"
 # This message is displayed when the player tries to register with different passwords.
 error-password-not-match="Passwords do not match!"
+# This message is displayed when someone attempts to reset password while it is disabled.
+error-password-resetting-disabled="Password resetting is disabled!"
 # This message is displayed when the player tries to register with a password that is too long.
 error-password-too-long="The password is too long!"
 # This message is displayed when the player tries to authorize with wrong password.
@@ -114,6 +144,10 @@ error-unknown="An unknown error occurred! Check console for further information.
 error-unknown-command="Unknown command!"
 # This message is displayed when someone attempts to refer an unknown user.
 error-unknown-user="This user does not exist!"
+# This message is displayed when the player tries to verify their email with a wrong verification code.
+error-wrong-mail-verify="Wrong verification code!"
+# This message is displayed when the player tries to reset their password with a wrong password reset code.
+error-wrong-password-reset="Wrong password reset code!"
 # This message is displayed when the player executes /librelogin about.
 # !! Clearing this message, or somehow making the command unexecutable is not only cringe, but also considered a violation of the license. !!
 info-about="This server is running FOSS authentication plugin, LibreLogin.\nVersion: %version%\nAuthors: kyngs, and other contributors\nSource: https://github.com/kyngs/LibreLogin\nLicense: Mozilla Public License 2.0"
@@ -143,8 +177,14 @@ info-kick="You have been kicked from the server for the following reason: %reaso
 info-logged-in="Logged in!"
 # This message is displayed when the player attempts to log in.
 info-logging-in="Logging in..."
+# This message is displayed when the user executes a command that sends an email.
+info-mail-sending="Sending email..."
+# This message is displayed when the user verifies their email.
+info-mail-verified="Email verified! You can now reset your password if you forget it."
 # This message is displayed when the player has no alts.
 info-no-alts="There are no other players with the same IP address."
+# This message is displayed when the player resets their password.
+info-password-reset="Password reset! You can now log in with your new password."
 # This message is displayed when the player logs in automatically because they have enabled /premium.
 info-premium-logged-in="You have been logged in automatically!"
 # This message is displayed when the player registers.
@@ -155,10 +195,20 @@ info-registering="Registering..."
 info-reloaded="Reloaded!"
 # This message is displayed when something is being reloaded.
 info-reloading="Reloading..."
+# This message is displayed when the user executes a command that sends a reset email.
+info-reset-password-mail-sent="Password reset email sent! If you don't see anything in your inbox, check your spam folder. You have 10 minutes to reset your password."
+# This message is displayed when the player attempts to reset their password.
+info-resetting-password="Resetting password..."
+# This message is displayed when the user executes a command that sends an email.
+info-sending-email="Sending email..."
+# This message is displayed when the user executes a command that sends an email.
+info-sent-email="Email sent!"
 # This message is displayed when the player logs in automatically because of a valid session.
 info-session-logged-in="You have been logged in automatically!"
 # This message is displayed when the player's information is requested.
 info-user="UUID: %uuid%\nPremium UUID: %premium_uuid%\nLast Seen: %last_seen%\nJoined: %joined%\n2FA: %2fa%\nIP: %ip%\nLast Authenticated: %last_authenticated%"
+# This message is displayed when the user executes a command that sends a verification email.
+info-verification-mail-sent="Verification email sent! If you don't see anything in your inbox, check your spam folder. You have 10 minutes to verify your email."
 # This message is displayed when the player enables 2FA.
 kick-2fa-enabled="Two-factor has been enabled! Please reconnect."
 # This message is displayed when the player is kicked because they authorize with wrong password.
@@ -175,8 +225,10 @@ kick-ip-limit="You have reached the maximum amount of accounts per IP!"
 # This occurs, when there is a profile conflict.
 # See https://github.com/kyngs/LibreLogin/wiki/Profile-Conflicts for more information.
 kick-name-mismatch="Oh no! It looks like an premium user with activated auto login changed their nickname to %nickname%, therefore there are 2 colliding accounts. Please contact support immediately."
+# This message is displayed when the player is kicked because there is not any limbo available.
+kick-no-limbo="There's no available limbo to connect you to. Please try again later. If you're the server administrator, please install NanoLimboPlugin."
 # This message is displayed when the player is kicked because there is not any server available.
-kick-no-server="There's no available server to connect you to. Please try again later."
+kick-no-lobby="There's no available lobby to connect you to. Please try again later."
 # This message is displayed when the player's username is already taken.
 kick-occupied-username="Please, change your username to &c%username%"
 # This message is displayed when the Mojang API is rate limiting us, therefore we cannot verify whether there is an account with the given username.
@@ -200,7 +252,7 @@ prompt-login="Please login using: &e/login &b<password> [2fa_code]"
 # This message is displayed when the player is prompted to register.
 prompt-register="Please register using: &e/register &b<password> <password>"
 # The config revision number. !!DO NOT TOUCH THIS!!
-revision=2
+revision=3
 # This subtitle is displayed when the player is prompted to login. Make sure that you have use-titles set to true in the configuration.
 sub-title-login="&e/login &b<password>"
 # This subtitle is displayed when the player is prompted to register. Make sure that you have use-titles set to true in the configuration.
@@ -211,12 +263,20 @@ syntax {
     "2fa-confirm"="<code>"
     # This message is displayed when the player attempts to change password with wrong syntax.
     change-password="<oldPassword> <newPassword>"
+    # This message is displayed when the player attempts to confirm password reset with wrong syntax.
+    confirm-password-reset="<code> <password> <passwordRepeat>"
+    # This message is displayed when the player attempts to test email with wrong syntax.
+    email-test="<address>"
     # This message is displayed when the player attempts to login with wrong syntax.
     login="<password> [2fa_code]"
     # This message is displayed when the player attempts to enable premium autologin with wrong syntax.
     premium="<password>"
     # This message is displayed when the player attempts to register with wrong syntax.
     register="<password> <passwordRepeat>"
+    # This message is displayed when the player attempts to reset password with wrong syntax.
+    reset-password=""
+    # This message is displayed when the player attempts to set email with wrong syntax.
+    set-email="<address> <password>"
     # This message is displayed when the player attempts to disable 2FA for other user with wrong syntax.
     user-2fa-off="<name>"
     # This message is displayed when the player attempts to get alts of other user with wrong syntax.
@@ -239,6 +299,8 @@ syntax {
     user-register="<name> <password>"
     # This message is displayed when the player attempts to unregister user with wrong syntax.
     user-unregister="<name>"
+    # This message is displayed when the player attempts to verify email with wrong syntax.
+    verify-email="<code>"
 }
 # This title is displayed when the player is prompted to login. Make sure that you have use-titles set to true in the configuration.
 title-login="&6&lLogin"
