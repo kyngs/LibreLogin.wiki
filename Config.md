@@ -159,6 +159,8 @@ migration {
     # authme-sqlite - Can convert from SQLite AuthMe BCrypt and SHA256
     # aegis-mysql - Can convert from MySQL Aegis BCrypt
     # dba-mysql - Can convert from MySQL DynamicBungeeAuth, which was configured to use SHA-512
+    # fastlogin-sqlite - Can convert from SQLite FastLogin, !!YOU MUST RUN CONVERSION FROM AUTHME FIRST!!
+    # fastlogin-mysql - Can convert from MySQL FastLogin, !!YOU MUST RUN CONVERSION FROM AUTHME FIRST!!
     # librelogin-mysql - Can convert from MySQL LibreLogin, useful for migrating to a different database
     # librelogin-sqlite - Can convert from SQLite LibreLogin, useful for migrating to a different database
     type=authme-sqlite
@@ -181,6 +183,11 @@ minimum-username-length=-1
 new-uuid-creator=CRACKED
 # !!THIS OPTION IS IRRELEVANT WHEN USING PAPER!! Should we ping servers to check if they are online, and get their player count? If you disable this, the pinging servers message will still appear in the console, even though the servers will not be pinged.
 ping-servers=false
+# Sets the strategy for resolving profile conflicts. Available strategies:
+# BLOCK - Kick both players with the message key "kick-name-mismatch". An admin must resolve the conflict manually.
+# USE_OFFLINE - Use the offline profile. When both of the players attempt to join, they will be provided with a login screen and will be able to login with the offline player's password. The online player will have to change their nickname to a available one in order to recover their account. Beware, that there's a 30 days cool down for changing nicknames.
+# OVERWRITE - Overwrite the offline profile's data with the online profile's data. This will irreversibly delete the offline player's data. !!USE WITH CAUTION; PLAYERS CAN AND WILL ABUSE THIS!!
+profile-conflict-resolution-strategy=BLOCK
 # Should we remember the last server/world a player was on? This is not recommended for large networks.
 remember-last-server=false
 # The config revision number. !!DO NOT TOUCH THIS!!
