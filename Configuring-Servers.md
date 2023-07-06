@@ -26,7 +26,7 @@ The example shows a situation where players connecting from **"bedwars.myserver.
 # The servers player should be sent to when they are authenticated. THE SERVERS MUST BE REGISTERED IN THE PROXY CONFIG.
 # The configuration allows configuring forced hosts; the servers in "root" are used when players do not connect from a forced host. Use § instead of dots.
 # See: https://github.com/kyngs/LibreLogin/wiki/Configuring-Forced-Hosts
-pass-through {
+lobby {
     root=[
         lobby1,
         lobby0
