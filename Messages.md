@@ -44,6 +44,8 @@ autocomplete {
     user-cracked="@players"
     # This hint is displayed when the player starts typing the /librelogin user delete command.
     user-delete="@players"
+    # This hint is displayed when the player starts typing the /librelogin user emailoff command.
+    user-email-off="@players"
     # This hint is displayed when the player starts typing the /librelogin user info command.
     user-info="@players"
     # This hint is displayed when the player starts typing the /librelogin user login command.
@@ -56,6 +58,8 @@ autocomplete {
     user-premium="@players"
     # This hint is displayed when the player starts typing the /librelogin user register command.
     user-register="@players password"
+    # This hint is displayed when the player starts typing the /librelogin user setemail command.
+    user-set-email="@players email"
     # This hint is displayed when the player starts typing the /librelogin user unregister command.
     user-unregister="@players"
     # This hint is displayed when the player starts typing the /verifyemail command.
@@ -206,7 +210,7 @@ info-sent-email="Email sent!"
 # This message is displayed when the player logs in automatically because of a valid session.
 info-session-logged-in="You have been logged in automatically!"
 # This message is displayed when the player's information is requested.
-info-user="UUID: %uuid%\nPremium UUID: %premium_uuid%\nLast Seen: %last_seen%\nJoined: %joined%\n2FA: %2fa%\nIP: %ip%\nLast Authenticated: %last_authenticated%"
+info-user="UUID: %uuid%\nPremium UUID: %premium_uuid%\nLast Seen: %last_seen%\nJoined: %joined%\n2FA: %2fa%\nEMail: %email%\nIP: %ip%\nLast Authenticated: %last_authenticated%"
 # This message is displayed when the user executes a command that sends a verification email.
 info-verification-mail-sent="Verification email sent! If you don't see anything in your inbox, check your spam folder. You have 10 minutes to verify your email."
 # This message is displayed when the player enables 2FA.
@@ -285,6 +289,8 @@ syntax {
     user-cracked="<name>"
     # This message is displayed when the player attempts to delete user with wrong syntax.
     user-delete="<name>"
+    # This message is displayed when the player attempts to disable EMail for other user with wrong syntax.
+    user-email-off="<name>"
     # This message is displayed when the player attempts to get user info with wrong syntax.
     user-info="<name>"
     # This message is displayed when the player attempts to login other user with wrong syntax.
@@ -297,6 +303,8 @@ syntax {
     user-premium="<name>"
     # This message is displayed when the player attempts to register other user with wrong syntax.
     user-register="<name> <password>"
+    # This message is displayed when the player attempts to set EMail for other user with wrong syntax.
+    user-set-email="<name> <email>"
     # This message is displayed when the player attempts to unregister user with wrong syntax.
     user-unregister="<name>"
     # This message is displayed when the player attempts to verify email with wrong syntax.
