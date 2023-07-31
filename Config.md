@@ -10,6 +10,9 @@
 #  You can find more information about LibreLogin on the github page:
 #  https://github.com/kyngs/LibreLogin
 
+# !!!THIS ONLY AFFECTS PAPER!!!
+# Verifies whether the IP the players had used when authenticating to Mojang matches the IP they are connecting from. Disabling this may break LibreLogin if the server is running under a reverse proxy/VPN.
+allow-proxy-connections=true
 # Commands that are allowed while the user is not authorized.
 allowed-commands-while-unauthorized=[
     login,
@@ -38,7 +41,7 @@ database {
             # The password of the database.
             password=""
             # The port of the database.
-            port=5432
+            port=3306
             # The user of the database.
             user=root
         }
@@ -52,7 +55,7 @@ database {
             # The password of the database.
             password=""
             # The port of the database.
-            port=3306
+            port=5432
             # The user of the database.
             user=root
         }
@@ -128,7 +131,7 @@ migration {
             # The password of the database.
             password=""
             # The port of the database.
-            port=5432
+            port=3306
             # The table of the old database.
             table=user-data
             # The user of the database.
@@ -144,7 +147,7 @@ migration {
             # The password of the database.
             password=""
             # The port of the database.
-            port=3306
+            port=5432
             # The user of the database.
             user=root
         }
@@ -161,6 +164,10 @@ migration {
     # authme-sqlite - Can convert from SQLite AuthMe BCrypt and SHA256
     # aegis-mysql - Can convert from MySQL Aegis BCrypt
     # dba-mysql - Can convert from MySQL DynamicBungeeAuth, which was configured to use SHA-512
+    # nlogin-sqlite - Can convert from SQLite NLogin SHA512
+    # nlogin-mysql - Can convert from MySQL NLogin SHA512
+    # loginsecurity-mysql - Can convert from MySQL LoginSecurity BCrypt
+    # loginsecurity-sqlite - Can convert from SQLite LoginSecurity BCrypt
     # fastlogin-sqlite - Can convert from SQLite FastLogin, !!YOU MUST RUN CONVERSION FROM AUTHME FIRST!!
     # fastlogin-mysql - Can convert from MySQL FastLogin, !!YOU MUST RUN CONVERSION FROM AUTHME FIRST!!
     # librelogin-mysql - Can convert from MySQL LibreLogin, useful for migrating to a different database
