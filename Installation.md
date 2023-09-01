@@ -1,4 +1,5 @@
 # Obtaining
+If you're installing LibreLogin on Paper, you'll also need protocollib
 You can obtain the plugin from the following sources:
   - [Github Releases](https://github.com/kyngs/LibreLogin/releases)
   - [SpigotMC page](https://www.spigotmc.org/resources/librelogin-bungee-velocity.101040/)
