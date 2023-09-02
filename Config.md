@@ -36,6 +36,8 @@ database {
             database=librelogin
             # The host of the database.
             host=localhost
+            # The JDBC URL of the database. Don't touch this if you don't know what you're doing. (Using jdbc:mariadb also works for pure mysql)
+            jdbc-url="jdbc:mariadb://%host%:%port%/%database%?autoReconnect=true&zeroDateTimeBehavior=convertToNull"
             # The maximum lifetime of a database connection in milliseconds. Don't touch this if you don't know what you're doing.
             max-life-time=600000
             # The password of the database.
@@ -91,6 +93,8 @@ limbo=[
     limbo0,
     limbo1
 ]
+# !!THIS OPTION IS IRRELEVANT WHEN USING PAPER!! Defines port(s) that limbo server can be bounded to.
+limbo-port-range="30000-40000"
 # !!WHEN USING PAPER, PUT ALL WORLDS UNDER "root"!!
 # On Paper, players will be spawned on the world spawn.
 # 
@@ -126,6 +130,8 @@ migration {
             database=librelogin
             # The host of the database.
             host=localhost
+            # The JDBC URL of the database. Don't touch this if you don't know what you're doing. (Using jdbc:mariadb also works for pure mysql)
+            jdbc-url="jdbc:mariadb://%host%:%port%/%database%?autoReconnect=true&zeroDateTimeBehavior=convertToNull"
             # The maximum lifetime of a database connection in milliseconds. Don't touch this if you don't know what you're doing.
             max-life-time=600000
             # The password of the database.
@@ -170,6 +176,7 @@ migration {
     # loginsecurity-sqlite - Can convert from SQLite LoginSecurity BCrypt
     # fastlogin-sqlite - Can convert from SQLite FastLogin, !!YOU MUST RUN CONVERSION FROM AUTHME FIRST!!
     # fastlogin-mysql - Can convert from MySQL FastLogin, !!YOU MUST RUN CONVERSION FROM AUTHME FIRST!!
+    # limboauth-mysql - Can convert from MySQL LimboAuth BCrypt and SHA256
     # librelogin-mysql - Can convert from MySQL LibreLogin, useful for migrating to a different database
     # librelogin-sqlite - Can convert from SQLite LibreLogin, useful for migrating to a different database
     type=authme-sqlite
