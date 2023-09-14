@@ -4,9 +4,7 @@ LibreLogin offers a vast API, which allows you to fit LibreLogin exactly to your
 ## Adding the repository
 ### Gradle (KTS):
 ```gradle
-maven {
-    url = uri("https://repo.kyngs.xyz/public")
-}
+maven("https://repo.kyngs.xyz/public")
 ```
 ### Gradle (Groovy):
 ```gradle
