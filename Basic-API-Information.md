@@ -21,7 +21,7 @@ maven {
 </repository>
 ```
 ## Adding the artifact
-**Substitute <version> for the version you want to depend on.** [You can browse available **releases** here](https://repo.kyngs.xyz/#/releases/xyz/kyngs/librelogin/API), [or you can browse available **snapshots** (dev builds) here.](https://repo.kyngs.xyz/#/snapshots/xyz/kyngs/librelogin/API)
+**Substitute \<version> for the version you want to depend on.** [You can browse available **releases** here](https://repo.kyngs.xyz/#/releases/xyz/kyngs/librelogin/API), [or you can browse available **snapshots** (dev builds) here.](https://repo.kyngs.xyz/#/snapshots/xyz/kyngs/librelogin/API)
 ### Gradle (KTS):
 ```gradle
 compileOnly("xyz.kyngs.librelogin:API:<version>")
