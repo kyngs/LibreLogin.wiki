@@ -82,6 +82,9 @@ debug=false
 default-crypto-provider=BCrypt-2A
 # !!THIS OPTION IS IRRELEVANT WHEN USING PAPER!! Should we fallback players to lobby servers if the server they are on shutdowns? If set to false, they will be kicked.
 fallback=true
+# By default, when choosing available lobby/limbos LibreLogin will rule out all the servers which are full.
+# Sometimes this may not work as expected. In such case, you can enable this option, which will ignore the max players field obtained by pinging the backend server.
+ignore-max-players-from-backend-ping=false
 # Sets the maximum amount of accounts that can be registered from the same IP address.
 # Set to zero or less to disable.
 # !!THIS IS NOT RECOMMENDED!! Due to the lack of IPv4 addresses, sometimes even entire villages share the same IP address.
