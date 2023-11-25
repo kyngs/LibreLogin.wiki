@@ -81,7 +81,7 @@ debug=false
 # Argon-2ID - Newest, should be safer than BCrypt-2A, however, it can slow down the server.
 default-crypto-provider=BCrypt-2A
 # !!THIS OPTION IS IRRELEVANT WHEN USING PAPER!! Should we fallback players to lobby servers if the server they are on shutdowns? If set to false, they will be kicked.
-fallback=true
+fallback=false
 # By default, when choosing available lobby/limbos LibreLogin will rule out all the servers which are full.
 # Sometimes this may not work as expected. In such case, you can enable this option, which will ignore the max players field obtained by pinging the backend server.
 ignore-max-players-from-backend-ping=false
@@ -168,7 +168,7 @@ migration {
     # Migrate the database on the next startup.
     on-next-startup=false
     # The type of the migration. Available Types:
-    # jpremium-mysql - Can convert from MySQL JPremium SHA256 and BCrypt
+    # jpremium-mysql - Can convert from MySQL JPremium SHA256, SHA512 and BCrypt
     # authme-mysql - Can convert from MySQL AuthMe BCrypt and SHA256
     # authme-sqlite - Can convert from SQLite AuthMe BCrypt and SHA256
     # aegis-mysql - Can convert from MySQL Aegis BCrypt
@@ -180,6 +180,8 @@ migration {
     # fastlogin-sqlite - Can convert from SQLite FastLogin, !!YOU MUST RUN CONVERSION FROM AUTHME FIRST!!
     # fastlogin-mysql - Can convert from MySQL FastLogin, !!YOU MUST RUN CONVERSION FROM AUTHME FIRST!!
     # limboauth-mysql - Can convert from MySQL LimboAuth BCrypt and SHA256
+    # authy-mysql - Can convert from MySQL Authy SHA256
+    # authy-sqlite - Can convert from SQLite Authy SHA256
     # librelogin-mysql - Can convert from MySQL LibreLogin, useful for migrating to a different database
     # librelogin-sqlite - Can convert from SQLite LibreLogin, useful for migrating to a different database
     type=authme-sqlite
