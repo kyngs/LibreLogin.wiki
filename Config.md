@@ -89,8 +89,6 @@ ignore-max-players-from-backend-ping=false
 # Set to zero or less to disable.
 # !!THIS IS NOT RECOMMENDED!! Due to the lack of IPv4 addresses, sometimes even entire villages share the same IP address.
 ip-limit=-1
-# Kick the player, if the password is wrong.
-kick-on-wrong-password=false
 # The authentication servers/worlds, players should be sent to, when not authenticated. On Paper, players will be spawned on the world spawn. THIS SERVERS MUST BE REGISTERED IN THE PROXY CONFIG. IN CASE OF PAPER, THE WORLDS MUST EXIST.
 limbo=[
     limbo0,
@@ -111,6 +109,8 @@ lobby {
     ]
 }
 mail {
+    # The email to use as a sender in the From field.
+    email="email@something.com"
     # Should we enable the email password recovery feature?
     enabled=false
     # The host of the SMTP server.
@@ -124,6 +124,8 @@ mail {
     # The username used to login to the SMTP server.
     username=username
 }
+# Kick the player, if the password was incorrect more or equal times. -1 means disabled
+max-login-attempts=-1
 # This is used for migrating the database from other plugins.
 # Please see the wiki for further information: https://github.com/kyngs/LibreLogin/wiki/Database-Migration
 migration {
@@ -186,6 +188,8 @@ migration {
     # librelogin-sqlite - Can convert from SQLite LibreLogin, useful for migrating to a different database
     type=authme-sqlite
 }
+# Time to reset login attempts. The amount of time the player should have waited for their login attempts to expire. On every rejoin, login attempts are reset.
+milliseconds-to-refresh-login-attempts=10000
 # This specifies how often players should be notified when not authenticated. Set to negative to disable.
 # This includes (but is not limited to):
 # - Message in chat
@@ -212,7 +216,7 @@ profile-conflict-resolution-strategy=BLOCK
 # Should we remember the last server/world a player was on? This is not recommended for large networks.
 remember-last-server=false
 # The config revision number. !!DO NOT TOUCH THIS!!
-revision=6
+revision=8
 # Sets the login/register time limit in seconds. Set to negative to disable.
 seconds-to-authorize=-1
 # Defines a time in seconds after a player's session expires. Default value is one week (604800 seconds). Set to zero or less to disable sessions.
