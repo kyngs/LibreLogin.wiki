@@ -159,6 +159,8 @@ migration {
             password=""
             # The port of the database.
             port=5432
+            # The table of the old database.
+            table=user-data
             # The user of the database.
             user=root
         }
@@ -173,6 +175,7 @@ migration {
     # jpremium-mysql - Can convert from MySQL JPremium SHA256, SHA512 and BCrypt
     # authme-mysql - Can convert from MySQL AuthMe BCrypt and SHA256
     # authme-sqlite - Can convert from SQLite AuthMe BCrypt and SHA256
+    # authme-postgresql - Can convert from PostgreSQL AuthMe BCrypt and SHA256
     # aegis-mysql - Can convert from MySQL Aegis BCrypt
     # dba-mysql - Can convert from MySQL DynamicBungeeAuth, which was configured to use SHA-512
     # nlogin-sqlite - Can convert from SQLite NLogin SHA512
