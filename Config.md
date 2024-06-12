@@ -224,7 +224,7 @@ revision=8
 # Sets the login/register time limit in seconds. Set to negative to disable.
 seconds-to-authorize=-1
 # Defines a time in seconds after a player's session expires. Default value is one week (604800 seconds). Set to zero or less to disable sessions.
-session-timeout=604800
+session-timeout=0
 # This section is used for 2FA configuration.
 # !! YOU MUST HAVE PROTOCOLIZE INSTALLED FOR THIS TO WORK !!
 # 
