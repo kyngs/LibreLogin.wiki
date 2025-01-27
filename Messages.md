@@ -215,6 +215,8 @@ info-user="UUID: %uuid%\nPremium UUID: %premium_uuid%\nLast Seen: %last_seen%\nJ
 info-verification-mail-sent="Verification email sent! If you don't see anything in your inbox, check your spam folder. You have 10 minutes to verify your email."
 # This message is displayed when the player enables 2FA.
 kick-2fa-enabled="Two-factor has been enabled! Please reconnect."
+# This message is displayed when the player is already connected, but tries to join from another location.
+kick-already-connected="You are already connected!"
 # This message is displayed when the player is kicked because they authorize with wrong password.
 kick-error-password-wrong="Wrong password!"
 # This message is displayed when the player's username is not allowed.
